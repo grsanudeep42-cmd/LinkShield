@@ -27,6 +27,7 @@ import { ScanningView } from './components/ScanningView';
 import { StrictUrlAnalyzer, UrIResultStatus } from './services/strictUrlAnalyzer';
 import { BottomNav } from './components/BottomNav';
 import { DefaultBrowserPrompt } from './components/DefaultBrowserPrompt';
+import { getProxyBaseUrl } from './services/proxyConfig';
 
 const POPULAR_TARGET_BRANDS = [
   'paypal',
@@ -62,64 +63,25 @@ const expandShortUrl = async (
   shortUrl: string,
   maxHops = 5
 ): Promise<{ success: boolean; finalUrl: string | null; hops: number; reason?: string }> => {
-  let current = shortUrl;
-  const visited = new Set<string>([shortUrl]);
-
-  for (let hop = 0; hop < maxHops; hop++) {
-    const methods: Array<'HEAD' | 'GET'> = ['HEAD', 'GET'];
-    let progressed = false;
-
-    for (const method of methods) {
-      try {
-        const res = await fetchWithTimeout(
-          current,
-          { method, redirect: 'manual' },
-          6000
-        );
-        const isRedirect = [301, 302, 303, 307, 308].includes(res.status);
-        if (isRedirect) {
-          const location = res.headers.get('location');
-          if (!location) {
-            return { success: false, finalUrl: null, hops: hop, reason: 'redirect-without-location' };
-          }
-          const nextUrl = new URL(location, current).toString();
-          if (visited.has(nextUrl)) {
-            return { success: false, finalUrl: null, hops: hop, reason: 'redirect-loop' };
-          }
-          visited.add(nextUrl);
-          current = nextUrl;
-          progressed = true;
-          break;
-        }
-
-        if (res.ok) {
-          return { success: true, finalUrl: current, hops: hop };
-        }
-      } catch (err: any) {
-        if (err?.name === 'AbortError') {
-          return { success: false, finalUrl: null, hops: hop, reason: 'timeout' };
-        }
-      }
+  // Route expansion through the server-side proxy so node-fetch follows redirects
+  // with a real Chrome User-Agent, bypassing TinyURL/bit.ly bot-detection that
+  // blocks browser-native fetch() calls.
+  try {
+    const proxyBase = getProxyBaseUrl();
+    const res = await fetch(
+      `${proxyBase}/proxy?url=${encodeURIComponent(shortUrl)}&expandOnly=true`
+    );
+    if (!res.ok) {
+      return { success: false, finalUrl: shortUrl, hops: 0, reason: 'proxy_error' };
     }
-
-    if (!progressed) {
-      // Best-effort fallback: allow native redirect following once.
-      try {
-        const res = await fetchWithTimeout(current, { method: 'GET', redirect: 'follow' }, 6000);
-        if (res.ok) {
-          const finalUrl = res.url || current;
-          return { success: true, finalUrl, hops: hop };
-        }
-      } catch (err: any) {
-        if (err?.name === 'AbortError') {
-          return { success: false, finalUrl: null, hops: hop, reason: 'timeout' };
-        }
-      }
-      return { success: false, finalUrl: null, hops: hop, reason: 'network-or-bot-protection' };
+    const data = await res.json() as { finalUrl?: string | null; error?: string };
+    if (data.finalUrl && data.finalUrl !== shortUrl) {
+      return { success: true, finalUrl: data.finalUrl, hops: 1 };
     }
+    return { success: false, finalUrl: shortUrl, hops: 0, reason: data.error ?? 'no_redirect' };
+  } catch {
+    return { success: false, finalUrl: shortUrl, hops: 0, reason: 'fetch_failed' };
   }
-
-  return { success: false, finalUrl: null, hops: maxHops, reason: 'max-hops-exceeded' };
 };
 
 const normalizeLeet = (value: string): string => {
@@ -957,7 +919,10 @@ const App: React.FC = () => {
           finalReasonParts.push(`Domain intelligence: +${domainIntelContribution} pts (raw score ${domainInfo.riskScore}/100).`);
         }
       }
-      if (wasShortenedUrl) {
+      if (wasShortenedUrl && shortUrlExpansionFailed) {
+        totalScore += 40;
+        finalReasonParts.push('⚠️ Unable to verify shortened URL destination — treating as high risk');
+      } else if (wasShortenedUrl) {
         totalScore += 15; finalReasonParts.push('Suspicious: URL shortener used.');
       }
       if (subdomainCount > 3) {
