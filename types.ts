@@ -11,6 +11,7 @@ export interface ScanResultItem {
   reason: string;
   timestamp: string;
   riskCategory?: 'DANGEROUS' | 'SUSPICIOUS' | 'SAFE';
+  expandedUrl?: string;
   contentAnalysis?: {
     score: number;
     isSuspicious: boolean;

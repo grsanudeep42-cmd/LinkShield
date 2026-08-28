@@ -66,6 +66,7 @@ const expandShortUrl = async (
   // Route expansion through the server-side proxy so node-fetch follows redirects
   // with a real Chrome User-Agent, bypassing TinyURL/bit.ly bot-detection that
   // blocks browser-native fetch() calls.
+  console.log('[EXPAND] called with:', shortUrl);
   try {
     const proxyBase = getProxyBaseUrl();
     const res = await fetch(
@@ -75,6 +76,7 @@ const expandShortUrl = async (
       return { success: false, finalUrl: shortUrl, hops: 0, reason: 'proxy_error' };
     }
     const data = await res.json() as { finalUrl?: string | null; error?: string };
+    console.log('[EXPAND] result from proxy:', data);
     if (data.finalUrl && data.finalUrl !== shortUrl) {
       return { success: true, finalUrl: data.finalUrl, hops: 1 };
     }
@@ -1026,6 +1028,7 @@ const App: React.FC = () => {
       const result: ScanResultItem = {
         id: Date.now().toString(),
         url: originalUrl,
+        ...(expandedUrl && expandedUrl !== originalUrl ? { expandedUrl } : {}),
         status: finalStatus,
         riskCategory,
         reason: finalReasonParts.join(' '),

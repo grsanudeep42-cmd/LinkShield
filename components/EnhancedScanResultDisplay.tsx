@@ -566,9 +566,19 @@ export const ScanResultDisplay: React.FC<ScanResultDisplayProps> = ({ result, al
       {/* URL Scanned */}
       <div className="bg-panel rounded-2xl p-4 border border-white/5 flex flex-col gap-1.5 shadow-md">
         <span className="text-xs font-semibold text-gray-400 uppercase tracking-wider">URL Scanned:</span>
-        <div className="flex items-center justify-between">
-          <span className="text-sm text-white truncate max-w-[85%] font-medium">{result.url}</span>
-        </div>
+        {result.expandedUrl ? (
+          <div className="flex flex-col gap-1">
+            <span className="text-xs text-gray-500 truncate">{result.url}</span>
+            <div className="flex items-center gap-1.5">
+              <span className="text-gray-500 text-xs flex-shrink-0">↳ expanded to</span>
+              <span className="text-sm text-accent font-medium truncate">{result.expandedUrl}</span>
+            </div>
+          </div>
+        ) : (
+          <div className="flex items-center justify-between">
+            <span className="text-sm text-white truncate max-w-[85%] font-medium">{result.url}</span>
+          </div>
+        )}
       </div>
 
       {/* Risk Score */}
