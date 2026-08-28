@@ -675,84 +675,80 @@ const App: React.FC = () => {
         // Continue with analysis if check fails
       }
 
-      // 1. Always perform heuristic analysis.
+      // ─── PHASE 2: Parallel independent checks ────────────────────────────────
+      // heuristicResult is synchronous — run it immediately before the parallel block
+      updateProgress(35, 2, 'Running security checks in parallel...');
       const heuristicResult = settings.heuristic
         ? analyzeUrlHeuristically(analysisUrl)
         : { score: 0, isSuspicious: false, reasons: [], classification: 'Safe' };
 
+      const _hostname = new URL(analysisUrl).hostname;
+      const _protocol = new URL(analysisUrl).protocol;
+
+      const [
+        riskResult,
+        sslResult,
+        domainInfo,
+        contentAnalysisResultRaw,
+      ] = await Promise.all([
+        // DNS + HSTS risk score
+        getRiskScoreForHostname(_hostname).catch((e: unknown) => {
+          console.warn('Risk scoring failed:', e);
+          return null as null;
+        }),
+
+        // SSL / TLS certificate validation
+        validateCertificate(_hostname, _protocol).catch((e: unknown) => {
+          console.warn('SSL validation failed:', e);
+          return null as null;
+        }),
+
+        // Domain age / RDAP / IP geolocation
+        import('./services/domainInfoService')
+          .then((m) => m.getDomainInfo(_hostname))
+          .catch((e: unknown) => {
+            console.warn('Domain info lookup failed:', e);
+            return null as null;
+          }),
+
+        // Website content fetch + analysis
+        // Note: domainInfo not pre-passed here (runs in parallel); service fetches its own RDAP
+        checkRateLimit(_hostname)
+          ? analyzeWebsiteContent(analysisUrl).catch((e: unknown) => {
+              console.warn('Content analysis failed:', e);
+              return null as null;
+            })
+          : (console.log('[LinkShield] Rate limit exceeded for content analysis:', _hostname),
+             Promise.resolve(null as null)),
+      ]);
+
       if (signal.aborted) return;
-      updateProgress(35, 2, 'Running Threat Intel: Heuristics...');
+      updateProgress(80, 3, 'Collating results...');
 
-      // 2. Risk scoring via DNS/HSTS (best-effort; non-blocking)
+      // ─── Post-parallel: apply DNS signal → heuristic (preserves original behaviour) ──
       let riskScoreReason: string | null = null;
-      try {
-        updateProgress(50, 2, 'Network Scanning: DNS & HSTS checks...');
-        const hostname = new URL(analysisUrl).hostname;
-        const risk = await getRiskScoreForHostname(hostname);
-        if (risk.score >= 25) {
-          heuristicResult.isSuspicious = true;
-          const expl = [`Network risk score ${risk.score}/100.`].concat(risk.reasons).join(' ');
-          riskScoreReason = expl;
-        }
-      } catch (e) {
-        console.warn('Risk scoring failed:', e);
+      if (riskResult && riskResult.score >= 25) {
+        heuristicResult.isSuspicious = true;
+        riskScoreReason = [`Network risk score ${riskResult.score}/100.`]
+          .concat(riskResult.reasons)
+          .join(' ');
       }
 
-      // 3.5. SSL/TLS Certificate Validation
-      let sslResult: any = null;
-      try {
-        updateProgress(52, 2, 'Validating SSL/TLS certificate...');
-        const hostname = new URL(analysisUrl).hostname;
-        const protocol = new URL(analysisUrl).protocol;
-        sslResult = await validateCertificate(hostname, protocol);
-        console.log('[LinkShield] SSL Validation Result:', sslResult);
-      } catch (e) {
-        console.warn('SSL validation failed:', e);
-      }
-
-      // 4. Domain information check (check age BEFORE content analysis)
-      let domainInfo: any = null;
+      // ─── Post-parallel: age-based block flag (depends on domainInfo) ───────────
       let shouldBlockDueToAge = false;
-      try {
-        updateProgress(55, 2, 'Checking Registration Age...');
-        const hostname = new URL(analysisUrl).hostname;
-        const { getDomainInfo } = await import('./services/domainInfoService');
-        domainInfo = await getDomainInfo(hostname);
-
-        // BLOCK domains less than 5 days old
-        if (domainInfo.domainAge !== null && domainInfo.domainAge < 5) {
-          shouldBlockDueToAge = true;
-          console.warn(`[LinkShield] 🚫 BLOCKING: Domain is only ${domainInfo.domainAge} days old (less than 5 days)`);
-        }
-      } catch (err) {
-        console.warn('Domain info lookup failed:', err);
+      if (domainInfo?.domainAge !== null && domainInfo?.domainAge !== undefined && domainInfo.domainAge < 5) {
+        shouldBlockDueToAge = true;
+        console.warn(`[LinkShield] 🚫 BLOCKING: Domain is only ${domainInfo.domainAge} days old (less than 5 days)`);
       }
 
-      // 4. Content analysis (best-effort; non-blocking)
-      let contentAnalysisResult: any = null;
-      let contentAnalysisError: string | null = null;
-      try {
-        const hostname = new URL(analysisUrl).hostname;
-        if (checkRateLimit(hostname)) {
-          console.log('[LinkShield] Starting content analysis for:', analysisUrl);
-          updateProgress(65, 3, 'Analyzing Website Content...');
-          // Pass the already-fetched domainInfo so the service does not make a second RDAP call
-          contentAnalysisResult = await analyzeWebsiteContent(analysisUrl, domainInfo ?? undefined);
-          console.log('[LinkShield] Content analysis completed. Score:', contentAnalysisResult.score);
-
-          // Ensure domainInfo is always present on the analysis result
-          if (domainInfo && contentAnalysisResult.analysis) {
-            contentAnalysisResult.analysis.domainInfo = domainInfo;
-          }
-        } else {
-          console.log('[LinkShield] Rate limit exceeded for content analysis:', hostname);
-          contentAnalysisError = 'Content analysis rate limited';
-        }
-      } catch (err) {
-        console.warn('Content analysis failed:', err);
-        contentAnalysisError = err instanceof Error ? err.message : 'Content analysis unavailable';
+      // ─── Post-parallel: wire domainInfo into content result ─────────────────────
+      let contentAnalysisResult: any = contentAnalysisResultRaw;
+      const contentAnalysisError: string | null = null;
+      if (contentAnalysisResult && domainInfo && contentAnalysisResult.analysis) {
+        contentAnalysisResult.analysis.domainInfo = domainInfo;
       }
 
+      // ─── Fallback when content fetch failed but domainInfo succeeded ────────────
       if (!contentAnalysisResult && domainInfo) {
         contentAnalysisResult = {
           isSuspicious: domainInfo.riskScore >= 30,
@@ -789,6 +785,7 @@ const App: React.FC = () => {
           warnings: contentAnalysisError ? [contentAnalysisError] : [],
         };
       }
+      // ─── END PHASE 2 ──────────────────────────────────────────────────────────
 
       if (signal.aborted) return;
       updateProgress(85, 4, 'Finalizing Risk Scoring...');
