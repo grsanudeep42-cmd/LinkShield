@@ -841,18 +841,27 @@ const App: React.FC = () => {
             hasExactBrandMatch = true;
             continue;
           }
-          const similarity = levenshteinSimilarity(candidate, brand);
+          // Inline leet normalization — catches g00gle, paypa1, p@ypal etc.
+          // even if getDomainCandidates() didn't produce a normalized variant
+          const normalizedCandidate = candidate
+            .replace(/0/g, 'o').replace(/1/g, 'l').replace(/3/g, 'e')
+            .replace(/4/g, 'a').replace(/5/g, 's').replace(/6/g, 'g')
+            .replace(/7/g, 't').replace(/@/g, 'a').replace(/\$/g, 's');
+          const similarity = levenshteinSimilarity(normalizedCandidate, brand);
           if (similarity > bestSimilarityScore) bestSimilarityScore = similarity;
         }
       }
       const typosquattingDetected = !hasExactBrandMatch && bestSimilarityScore > 0.8;
 
       // ====== 🚨 HIGH-RISK SIGNALS ======
+      // Each check fires independently — typosquat + login form can both score
       if (brandImpersonation && loginForm) {
         totalScore += 50; finalReasonParts.push('High Risk: Brand impersonation with login form.');
-      } else if (externalFormAction) {
+      }
+      if (externalFormAction) {
         totalScore += 40; finalReasonParts.push('High Risk: Form submits to external domain.');
-      } else if (typosquattingDetected) {
+      }
+      if (typosquattingDetected) {
         totalScore += 35; finalReasonParts.push('High Risk: Typosquatting/Lookalike domain detected.');
       }
 
