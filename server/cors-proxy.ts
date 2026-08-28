@@ -65,6 +65,28 @@ process.on('SIGTERM', async () => {
 
 // Proxy endpoint for content analysis
 app.get('/proxy', async (req, res) => {
+  // ====== expandOnly: resolve redirect chain, return final URL, no content fetch ======
+  if (req.query.expandOnly === 'true') {
+    const rawUrl = req.query.url;
+    if (!rawUrl || typeof rawUrl !== 'string') {
+      return res.status(400).json({ finalUrl: null, error: 'url_required' });
+    }
+    try {
+      const response = await fetch(rawUrl, {
+        method: 'GET',
+        redirect: 'follow',
+        headers: {
+          'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
+        },
+        signal: AbortSignal.timeout(15000),
+      });
+      return res.json({ finalUrl: response.url, status: response.status });
+    } catch {
+      return res.json({ finalUrl: null, error: 'expansion_failed' });
+    }
+  }
+  // ====== end expandOnly ======
+
   const startTime = Date.now();
   let page: any = null;
   
