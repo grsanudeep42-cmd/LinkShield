@@ -93,11 +93,14 @@ const normalizeLeet = (value: string): string => {
     '3': 'e',
     '4': 'a',
     '5': 's',
+    '6': 'g',
     '7': 't',
     '8': 'b',
-    '9': 'g'
+    '9': 'g',
+    '@': 'a',
+    '$': 's'
   };
-  return value.replace(/[01345789]/g, (ch) => map[ch] || ch);
+  return value.replace(/[013456789@$]/g, (ch) => map[ch] || ch);
 };
 
 const levenshteinDistance = (a: string, b: string): number => {
