@@ -889,7 +889,10 @@ function analyzeLayout(forms: ParsedForm[], images: ImageAnalysis[]): LayoutAnal
 /**
  * Main content analysis function
  */
-export async function analyzeWebsiteContent(url: string): Promise<ContentAnalysisResult> {
+export async function analyzeWebsiteContent(
+  url: string,
+  prefetchedDomainInfo?: DomainInfo
+): Promise<ContentAnalysisResult> {
   const startTime = Date.now();
   const warnings: string[] = [];
   const reasons: string[] = [];
@@ -926,19 +929,23 @@ export async function analyzeWebsiteContent(url: string): Promise<ContentAnalysi
     };
   }
 
-  let domainInfo: DomainInfo | undefined;
-  const domainInfoPromise = getDomainInfo(urlObj.hostname)
-    .then((info) => {
-      domainInfo = info;
-      console.log('[LinkShield] Domain info retrieved:', {
-        ip: info.ipAddress,
-        age: info.domainAge,
-        country: info.country,
-      });
-    })
-    .catch((err) => {
-      console.warn('[LinkShield] Domain info lookup failed:', err);
-    });
+  // Bug fix: avoid a second getDomainInfo() RDAP call if App.tsx already fetched it.
+  // If prefetchedDomainInfo is provided, use it directly; otherwise fetch it here.
+  let domainInfo: DomainInfo | undefined = prefetchedDomainInfo;
+  const domainInfoPromise: Promise<void> = prefetchedDomainInfo
+    ? Promise.resolve()
+    : getDomainInfo(urlObj.hostname)
+        .then((info) => {
+          domainInfo = info;
+          console.log('[LinkShield] Domain info retrieved (internal fetch):', {
+            ip: info.ipAddress,
+            age: info.domainAge,
+            country: info.country,
+          });
+        })
+        .catch((err) => {
+          console.warn('[LinkShield] Domain info lookup failed:', err);
+        });
 
   try {
     console.log(`[LinkShield] Starting content analysis for: ${url}`);
@@ -1038,9 +1045,10 @@ export async function analyzeWebsiteContent(url: string): Promise<ContentAnalysi
       hasSecurityHeaders: security.hasSecurityHeaders
     });
 
-    // Add domain info risk score to total score (15% weight)
+    // Note: domain age/IP age numerical scoring is handled exclusively in App.tsx
+    // final scoring engine to avoid double-penalization. Only informational reasons
+    // are surfaced here for display in the results panel.
     if (domainInfo) {
-      score += domainInfo.riskScore * 0.15;
       if (domainInfo.reasons.length > 0) {
         // Filter out "Domain age could not be determined" if it's a well-known domain
         const wellKnownDomains = ['leetcode.com', 'github.com', 'stackoverflow.com', 'reddit.com',
@@ -1049,44 +1057,22 @@ export async function analyzeWebsiteContent(url: string): Promise<ContentAnalysi
         const isWellKnown = wellKnownDomains.some(d => urlObj.hostname.toLowerCase().includes(d));
 
         if (isWellKnown && domainInfo.reasons.some(r => r.includes('Domain age could not be determined'))) {
-          // Don't penalize well-known domains for missing age data
+          // Don't surface age-unknown noise for well-known domains
           reasons.push(...domainInfo.reasons.filter(r => !r.includes('Domain age could not be determined')));
         } else {
           reasons.push(...domainInfo.reasons);
         }
       }
 
-      // High risk indicators from domain info
+      // Informational messages only — no score changes here
       if (domainInfo.isNewDomain) {
-        score += 10; // Additional penalty for very new domains
         reasons.push(`⚠️ Very new domain (${domainInfo.domainAge} days old) - high phishing risk`);
       } else if (domainInfo.isSuspiciousAge) {
-        score += 5; // Moderate penalty for new domains
         reasons.push(`⚠️ New domain (${domainInfo.domainAge} days old) - moderate risk`);
       } else if (domainInfo.domainAge && domainInfo.domainAge > 365) {
         reasons.push(`✅ Established domain (${Math.floor(domainInfo.domainAge / 365)} years old)`);
       }
 
-      // Additional IP/domain age analysis module (additive only, does not replace existing score)
-      if (domainInfo.domainAge !== null) {
-        if (domainInfo.domainAge < 7) {
-          score += 25;
-        } else if (domainInfo.domainAge < 30) {
-          score += 15;
-        } else if (domainInfo.domainAge < 180) {
-          score += 5;
-        }
-      }
-
-      if (domainInfo.ipAge !== null) {
-        if (domainInfo.ipAge < 30) {
-          score += 15;
-        } else if (domainInfo.ipAge < 180) {
-          score += 5;
-        }
-      }
-
-      // Required finding messages for recent domain/IP ages
       if (domainInfo.domainAge !== null && domainInfo.domainAge < 30) {
         reasons.push('⚠️ Recently registered domain – higher phishing risk');
       }

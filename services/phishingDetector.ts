@@ -52,7 +52,9 @@ const trustedDomains = new Set([
   'amazon.com', 'microsoft.com', 'apple.com', 'netflix.com', 'spotify.com',
   'dropbox.com', 'adobe.com', 'paypal.com', 'stripe.com', 'shopify.com',
   'cloudflare.com', 'aws.amazon.com', 'googleapis.com', 'googleusercontent.com',
-  'youtube.com', 'youtu.be', 'goo.gl', 'bit.ly', 't.co', 'tinyurl.com',
+  'youtube.com', 'youtu.be',
+  // NOTE: bit.ly, goo.gl, tinyurl.com, t.co are intentionally NOT here —
+  // they are URL shorteners and must receive the shortener penalty, not a trust bonus.
   'medium.com', 'dev.to', 'hashnode.com', 'substack.com', 'notion.so',
   'figma.com', 'canva.com', 'zoom.us', 'slack.com', 'discord.com',
   'twitch.tv', 'vimeo.com', 'dailymotion.com', 'soundcloud.com',

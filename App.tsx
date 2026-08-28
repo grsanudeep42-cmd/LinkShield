@@ -772,10 +772,11 @@ const App: React.FC = () => {
         if (checkRateLimit(hostname)) {
           console.log('[LinkShield] Starting content analysis for:', analysisUrl);
           updateProgress(65, 3, 'Analyzing Website Content...');
-          contentAnalysisResult = await analyzeWebsiteContent(analysisUrl);
+          // Pass the already-fetched domainInfo so the service does not make a second RDAP call
+          contentAnalysisResult = await analyzeWebsiteContent(analysisUrl, domainInfo ?? undefined);
           console.log('[LinkShield] Content analysis completed. Score:', contentAnalysisResult.score);
 
-          // Merge domain info into content analysis if available
+          // Ensure domainInfo is always present on the analysis result
           if (domainInfo && contentAnalysisResult.analysis) {
             contentAnalysisResult.analysis.domainInfo = domainInfo;
           }
