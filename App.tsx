@@ -909,6 +909,19 @@ const App: React.FC = () => {
         }
       }
 
+      // ====== 🔍 HEURISTIC SCORE CONTRIBUTION (Bug C fix) ======
+      // heuristicResult.score was previously computed but discarded. It captures signals
+      // not explicitly checked above: suspicious TLDs, excessive encoded chars, unusual
+      // ports, phishing keywords in path, known IP-logging domains, etc.
+      // Weight: 25% — reduced to limit double-counting with @/IP/brand checks above.
+      if (settings.heuristic && heuristicResult.score > 0) {
+        const heuristicContribution = Math.round(heuristicResult.score * 0.25);
+        if (heuristicContribution > 0) {
+          totalScore += heuristicContribution;
+          finalReasonParts.push(`Heuristic analysis: +${heuristicContribution} pts (raw score ${heuristicResult.score}/100).`);
+        }
+      }
+
       // ====== 🔒 SSL/TLS SECURITY SIGNALS ======
       if (sslResult && sslResult.verified !== false) {
         if (!sslResult.valid) {
@@ -932,6 +945,17 @@ const App: React.FC = () => {
       const domainAgeDays = domainInfo?.domainAge ?? -1;
       if (domainAgeDays >= 0 && domainAgeDays < 30) {
         totalScore += 20; finalReasonParts.push('Suspicious: Domain is less than 30 days old.');
+      }
+      // ====== 🌐 DOMAIN INTELLIGENCE CONTRIBUTION (Bug A fix) ======
+      // domainInfo.riskScore was previously computed but discarded. It captures signals
+      // not above: domain resolves to no IP, suspicious ISP/hosting, country risk, IP age.
+      // Weight: 10% — small weight because domain age is already scored above (+20).
+      if (domainInfo && typeof domainInfo.riskScore === 'number' && domainInfo.riskScore > 0) {
+        const domainIntelContribution = Math.round(domainInfo.riskScore * 0.10);
+        if (domainIntelContribution > 0) {
+          totalScore += domainIntelContribution;
+          finalReasonParts.push(`Domain intelligence: +${domainIntelContribution} pts (raw score ${domainInfo.riskScore}/100).`);
+        }
       }
       if (wasShortenedUrl) {
         totalScore += 15; finalReasonParts.push('Suspicious: URL shortener used.');
