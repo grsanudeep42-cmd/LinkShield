@@ -1,0 +1,33 @@
+graph TD
+    classDef default fill:#f9f9f9,stroke:#333,stroke-width:2px,color:#333,font-family:sans-serif;
+    classDef inputNode fill:#0f172a,stroke:#1e293b,stroke-width:2px,color:#fff,font-weight:bold,padding:10px;
+    classDef processNode fill:#336699,stroke:#2563eb,stroke-width:2px,color:#fff,font-weight:bold,rx:5px,ry:5px;
+    classDef parallelNode fill:#0088cc,stroke:#0284c7,stroke-width:2px,color:#fff,font-weight:bold,rx:5px,ry:5px;
+    classDef engineNode fill:#d97706,stroke:#b45309,stroke-width:2px,color:#fff,font-weight:bold,rx:5px,ry:5px;
+    classDef outputNode fill:#059669,stroke:#047857,stroke-width:2px,color:#fff,font-weight:bold,rx:5px,ry:5px;
+
+    A[User Input: URL / QR / Deep Link]:::inputNode
+    B[URL Validator & Sanitization]:::processNode
+    C{Parallel Analysis Dispatcher}:::processNode
+
+    D["Static Heuristic Engine<br/>(Weight: 30%)"]:::parallelNode
+    E["IP & Domain Metadata<br/>(Weight: 20%)"]:::parallelNode
+    F["CORS DOM Scraping<br/>(Weight: 50%)"]:::parallelNode
+
+    H[Weighted Scoring Engine]:::engineNode
+    I[Decision Resolver]:::processNode
+    J[Action: Block / Proceed / Report]:::outputNode
+
+    A --> B
+    B --> C
+    
+    C --- D
+    C --- E
+    C --- F
+
+    D --> H
+    E --> H
+    F --> H
+
+    H --> I
+    I --> J

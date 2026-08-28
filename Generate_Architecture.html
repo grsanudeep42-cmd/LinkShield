@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Download LinkShield Architecture PNG</title>
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true, theme: 'base', themeVariables: { fontFamily: 'sans-serif' } });
+    
+    window.downloadPng = function() {
+      const svg = document.querySelector('.mermaid svg');
+      const canvas = document.createElement('canvas');
+      const ctx = canvas.getContext('2d');
+      const data = (new XMLSerializer()).serializeToString(svg);
+      const DOMURL = window.URL || window.webkitURL || window;
+      const img = new Image();
+      const svgBlob = new Blob([data], {type: 'image/svg+xml;charset=utf-8'});
+      const url = DOMURL.createObjectURL(svgBlob);
+      
+      img.onload = function () {
+        // High resolution padding
+        canvas.width = img.width * 2;
+        canvas.height = img.height * 2;
+        ctx.scale(2, 2);
+        ctx.fillStyle = "white";
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+        ctx.drawImage(img, 0, 0);
+        DOMURL.revokeObjectURL(url);
+        
+        const imgURI = canvas.toDataURL('image/png').replace('image/png', 'image/octet-stream');
+        const evt = new MouseEvent('click', { view: window, bubbles: false, cancelable: true });
+        const a = document.createElement('a');
+        a.setAttribute('download', 'architecture.png');
+        a.setAttribute('href', imgURI);
+        a.setAttribute('target', '_blank');
+        a.dispatchEvent(evt);
+      };
+      img.src = url;
+    };
+  </script>
+  <style>
+    body { font-family: sans-serif; text-align: center; padding: 40px; background: #f0f4f8; }
+    .btn { background-color: #059669; color: white; padding: 15px 30px; font-size: 18px; font-weight: bold; border: none; border-radius: 8px; cursor: pointer; margin-bottom: 30px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); transition: all 0.2s; }
+    .btn:hover { background-color: #047857; transform: translateY(-2px); box-shadow: 0 6px 8px rgba(0,0,0,0.15); }
+    .container { background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); display: inline-block; }
+  </style>
+</head>
+<body>
+  <h2>LinkShield Custom Architecture Generator</h2>
+  <p>Click the button below to instantly save your high-resolution Architecture PNG.</p>
+  <button class="btn" onclick="downloadPng()">📥 Download architecture.png</button>
+  
+  <div class="container">
+      <div class="mermaid">
+      graph TD
+          classDef default fill:#f9f9f9,stroke:#333,stroke-width:2px,color:#333,font-family:sans-serif;
+          classDef inputNode fill:#0f172a,stroke:#1e293b,stroke-width:2px,color:#fff,font-weight:bold,padding:10px;
+          classDef processNode fill:#336699,stroke:#2563eb,stroke-width:2px,color:#fff,font-weight:bold,rx:5px,ry:5px;
+          classDef parallelNode fill:#0088cc,stroke:#0284c7,stroke-width:2px,color:#fff,font-weight:bold,rx:5px,ry:5px;
+          classDef engineNode fill:#d97706,stroke:#b45309,stroke-width:2px,color:#fff,font-weight:bold,rx:5px,ry:5px;
+          classDef outputNode fill:#059669,stroke:#047857,stroke-width:2px,color:#fff,font-weight:bold,rx:5px,ry:5px;
+
+          A[User Input: URL / QR / Deep Link]:::inputNode
+          B[URL Validator & Sanitization]:::processNode
+          C{Parallel Analysis Dispatcher}:::processNode
+
+          D["Static Heuristic Engine<br/>(Weight: 30%)"]:::parallelNode
+          E["IP & Domain Metadata<br/>(Weight: 20%)"]:::parallelNode
+          F["CORS DOM Scraping<br/>(Weight: 50%)"]:::parallelNode
+
+          H[Weighted Scoring Engine]:::engineNode
+          I[Decision Resolver]:::processNode
+          J[Action: Block / Proceed / Report]:::outputNode
+
+          A --> B
+          B --> C
+          
+          C --- D
+          C --- E
+          C --- F
+
+          D --> H
+          E --> H
+          F --> H
+
+          H --> I
+          I --> J
+      </div>
+  </div>
+</body>
+</html>

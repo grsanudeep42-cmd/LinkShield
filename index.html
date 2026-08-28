@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0, user-scalable=no" />
+  <title>LinkShield</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            background: '#060B19', // very dark navy
+            panel: '#111827',      // card background
+            text: '#F3F4F6',
+            accent: '#8B5CF6',     // purple/blue gradient stop
+            primary: '#3B82F6',    // blue gradient start
+            secondary: '#10B981',  // green accent
+            success: '#10B981',
+            danger: '#EF4444',
+          },
+          fontFamily: {
+            sans: ['Inter', 'SF Pro Display', 'sans-serif'],
+          },
+          boxShadow: {
+            'glow-primary': '0 0 15px rgba(59, 130, 246, 0.5)',
+            'glow-success': '0 0 15px rgba(16, 185, 129, 0.5)',
+            'glow-danger': '0 0 15px rgba(239, 68, 68, 0.5)',
+          },
+          keyframes: {
+            shake: {
+              '0%, 100%': { transform: 'translateX(0)' },
+              '10%, 30%, 50%, 70%, 90%': { transform: 'translateX(-10px)' },
+              '20%, 40%, 60%, 80%': { transform: 'translateX(10px)' },
+            },
+            popIn: {
+              '0%': { transform: 'scale(0.5)', opacity: '0' },
+              '100%': { transform: 'scale(1)', opacity: '1' },
+            },
+            fadeIn: {
+              '0%': { opacity: '0' },
+              '100%': { opacity: '1' },
+            }
+          },
+          animation: {
+            shake: 'shake 0.5s ease-in-out',
+            popIn: 'popIn 0.3s ease-out forwards',
+            fadeIn: 'fadeIn 0.2s ease-out forwards',
+          }
+        }
+      }
+    }
+  </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "react/": "https://aistudiocdn.com/react@^19.1.1/"
+  }
+}
+</script>
+  <link rel="stylesheet" href="/index.css">
+</head>
+
+<body class="bg-background text-text">
+  <div id="root"></div>
+  <div id="scanner-root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+
+</html>

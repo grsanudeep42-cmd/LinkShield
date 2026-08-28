@@ -1,0 +1,1837 @@
+﻿Initialized native services in: C:\Users\rahul\.gradle\native
+Initialized jansi services in: C:\Users\rahul\.gradle\native
+The client will now receive all logging from the daemon (pid: 10464). The daemon log file: C:\Users\rahul\.gradle\daemon\8.13\daemon-10464.out.log
+Starting 5th build in daemon [uptime: 3 mins 15.763 secs, performance: 99%, GC rate: 0.00/s, heap usage: 0% of 1.5 GiB]
+Using 16 worker leases.
+Configuration on demand is an incubating feature.
+Now considering [C:\Rahul\Rahul\backup\linkshield[pro]\android] as hierarchies to watch
+Watching the file system is configured to be enabled if available
+File system watching is active
+Starting Build
+Settings evaluated using settings file 'C:\Rahul\Rahul\backup\linkshield[pro]\android\settings.gradle'.
+Projects loaded. Root project using build file 'C:\Rahul\Rahul\backup\linkshield[pro]\android\build.gradle'.
+Included projects: [root project 'android', project ':app', project ':capacitor-android', project ':capacitor-app', project ':capacitor-browser', project ':capacitor-cordova-android-plugins', project ':capacitor-mlkit-barcode-scanning']
+
+> Configure project :
+Evaluating root project 'android' using build file 'C:\Rahul\Rahul\backup\linkshield[pro]\android\build.gradle'.
+
+> Configure project :app
+Evaluating project ':app' using build file 'C:\Rahul\Rahul\backup\linkshield[pro]\android\app\build.gradle'.
+Using default execution profile
+google-services.json not found, google-services plugin not applied. Push Notifications won't work
+WARNING: Using flatDir should be avoided because it doesn't support any meta-data formats.
+
+> Configure project :capacitor-android
+Evaluating project ':capacitor-android' using build file 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\build.gradle'.
+Using default execution profile
+
+> Configure project :capacitor-app
+Evaluating project ':capacitor-app' using build file 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\build.gradle'.
+Using default execution profile
+
+> Configure project :capacitor-browser
+Evaluating project ':capacitor-browser' using build file 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\build.gradle'.
+Using default execution profile
+
+> Configure project :capacitor-cordova-android-plugins
+Evaluating project ':capacitor-cordova-android-plugins' using build file 'C:\Rahul\Rahul\backup\linkshield[pro]\android\capacitor-cordova-android-plugins\build.gradle'.
+Using default execution profile
+WARNING: Using flatDir should be avoided because it doesn't support any meta-data formats.
+
+> Configure project :capacitor-mlkit-barcode-scanning
+Evaluating project ':capacitor-mlkit-barcode-scanning' using build file 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor-mlkit\barcode-scanning\android\build.gradle'.
+Using default execution profile
+Task name matched 'assembleDebug'
+Selected primary task 'assembleDebug' from project :
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\capacitor-cordova-android-plugins\src\main\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\capacitor-cordova-android-plugins\src\main\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\capacitor-cordova-android-plugins\src\main\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\capacitor-cordova-android-plugins\src\main\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor-mlkit\barcode-scanning\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor-mlkit\barcode-scanning\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor-mlkit\barcode-scanning\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor-mlkit\barcode-scanning\android\libs', not found
+All projects evaluated.
+Tasks to be executed: [task ':app:preBuild', task ':app:preDebugBuild', task ':app:mergeDebugNativeDebugMetadata', task ':app:javaPreCompileDebug', task ':capacitor-android:preBuild', task ':capacitor-android:preDebugBuild', task ':capacitor-android:writeDebugAarMetadata', task ':capacitor-app:preBuild', task ':capacitor-app:preDebugBuild', task ':capacitor-app:writeDebugAarMetadata', task ':capacitor-browser:preBuild', task ':capacitor-browser:preDebugBuild', task ':capacitor-browser:writeDebugAarMetadata', task ':capacitor-cordova-android-plugins:preBuild', task ':capacitor-cordova-android-plugins:preDebugBuild', task ':capacitor-cordova-android-plugins:writeDebugAarMetadata', task ':capacitor-mlkit-barcode-scanning:preBuild', task ':capacitor-mlkit-barcode-scanning:preDebugBuild', task ':capacitor-mlkit-barcode-scanning:writeDebugAarMetadata', task ':app:checkDebugAarMetadata', task ':capacitor-android:processDebugNavigationResources', task ':capacitor-app:processDebugNavigationResources', task ':capacitor-browser:processDebugNavigationResources', task ':capacitor-cordova-android-plugins:processDebugNavigationResources', task ':capacitor-mlkit-barcode-scanning:processDebugNavigationResources', task ':app:processDebugNavigationResources', task ':app:compileDebugNavigationResources', task ':app:generateDebugResValues', task ':capacitor-android:generateDebugResValues', task ':capacitor-android:generateDebugResources', task ':capacitor-android:packageDebugResources', task ':capacitor-app:generateDebugResValues', task ':capacitor-app:generateDebugResources', task ':capacitor-app:packageDebugResources', task ':capacitor-browser:generateDebugResValues', task ':capacitor-browser:generateDebugResources', task ':capacitor-browser:packageDebugResources', task ':capacitor-cordova-android-plugins:generateDebugResValues', task ':capacitor-cordova-android-plugins:generateDebugResources', task ':capacitor-cordova-android-plugins:packageDebugResources', task ':capacitor-mlkit-barcode-scanning:generateDebugResValues', task ':capacitor-mlkit-barcode-scanning:generateDebugResources', task ':capacitor-mlkit-barcode-scanning:packageDebugResources', task ':app:mapDebugSourceSetPaths', task ':app:generateDebugResources', task ':app:mergeDebugResources', task ':app:packageDebugResources', task ':app:parseDebugLocalResources', task ':app:createDebugCompatibleScreenManifests', task ':app:extractDeepLinksDebug', task ':capacitor-android:extractDeepLinksDebug', task ':capacitor-android:processDebugManifest', task ':capacitor-app:extractDeepLinksDebug', task ':capacitor-app:processDebugManifest', task ':capacitor-browser:extractDeepLinksDebug', task ':capacitor-browser:processDebugManifest', task ':capacitor-cordova-android-plugins:extractDeepLinksDebug', task ':capacitor-cordova-android-plugins:processDebugManifest', task ':capacitor-mlkit-barcode-scanning:extractDeepLinksDebug', task ':capacitor-mlkit-barcode-scanning:processDebugManifest', task ':app:processDebugMainManifest', task ':app:processDebugManifest', task ':app:processDebugManifestForPackage', task ':capacitor-android:compileDebugLibraryResources', task ':capacitor-android:parseDebugLocalResources', task ':capacitor-android:generateDebugRFile', task ':capacitor-app:compileDebugLibraryResources', task ':capacitor-app:parseDebugLocalResources', task ':capacitor-app:generateDebugRFile', task ':capacitor-browser:compileDebugLibraryResources', task ':capacitor-browser:parseDebugLocalResources', task ':capacitor-browser:generateDebugRFile', task ':capacitor-cordova-android-plugins:compileDebugLibraryResources', task ':capacitor-cordova-android-plugins:parseDebugLocalResources', task ':capacitor-cordova-android-plugins:generateDebugRFile', task ':capacitor-mlkit-barcode-scanning:compileDebugLibraryResources', task ':capacitor-mlkit-barcode-scanning:parseDebugLocalResources', task ':capacitor-mlkit-barcode-scanning:generateDebugRFile', task ':app:processDebugResources', task ':capacitor-android:javaPreCompileDebug', task ':capacitor-android:compileDebugJavaWithJavac', task ':capacitor-android:bundleLibCompileToJarDebug', task ':capacitor-app:javaPreCompileDebug', task ':capacitor-app:compileDebugJavaWithJavac', task ':capacitor-app:bundleLibCompileToJarDebug', task ':capacitor-browser:javaPreCompileDebug', task ':capacitor-browser:compileDebugJavaWithJavac', task ':capacitor-browser:bundleLibCompileToJarDebug', task ':capacitor-cordova-android-plugins:javaPreCompileDebug', task ':capacitor-cordova-android-plugins:compileDebugJavaWithJavac', task ':capacitor-cordova-android-plugins:bundleLibCompileToJarDebug', task ':capacitor-mlkit-barcode-scanning:javaPreCompileDebug', task ':capacitor-mlkit-barcode-scanning:compileDebugJavaWithJavac', task ':capacitor-mlkit-barcode-scanning:bundleLibCompileToJarDebug', task ':app:compileDebugJavaWithJavac', task ':app:mergeDebugShaders', task ':app:compileDebugShaders', task ':app:generateDebugAssets', task ':capacitor-android:mergeDebugShaders', task ':capacitor-android:compileDebugShaders', task ':capacitor-android:generateDebugAssets', task ':capacitor-android:mergeDebugAssets', task ':capacitor-app:mergeDebugShaders', task ':capacitor-app:compileDebugShaders', task ':capacitor-app:generateDebugAssets', task ':capacitor-app:mergeDebugAssets', task ':capacitor-browser:mergeDebugShaders', task ':capacitor-browser:compileDebugShaders', task ':capacitor-browser:generateDebugAssets', task ':capacitor-browser:mergeDebugAssets', task ':capacitor-cordova-android-plugins:mergeDebugShaders', task ':capacitor-cordova-android-plugins:compileDebugShaders', task ':capacitor-cordova-android-plugins:generateDebugAssets', task ':capacitor-cordova-android-plugins:mergeDebugAssets', task ':capacitor-mlkit-barcode-scanning:mergeDebugShaders', task ':capacitor-mlkit-barcode-scanning:compileDebugShaders', task ':capacitor-mlkit-barcode-scanning:generateDebugAssets', task ':capacitor-mlkit-barcode-scanning:mergeDebugAssets', task ':app:mergeDebugAssets', task ':app:compressDebugAssets', task ':capacitor-mlkit-barcode-scanning:bundleLibRuntimeToJarDebug', task ':capacitor-android:bundleLibRuntimeToJarDebug', task ':capacitor-app:bundleLibRuntimeToJarDebug', task ':capacitor-browser:bundleLibRuntimeToJarDebug', task ':capacitor-cordova-android-plugins:bundleLibRuntimeToJarDebug', task ':app:desugarDebugFileDependencies', task ':app:dexBuilderDebug', task ':app:mergeDebugGlobalSynthetics', task ':app:processDebugJavaRes', task ':capacitor-android:processDebugJavaRes', task ':capacitor-app:processDebugJavaRes', task ':capacitor-browser:processDebugJavaRes', task ':capacitor-cordova-android-plugins:processDebugJavaRes', task ':capacitor-mlkit-barcode-scanning:processDebugJavaRes', task ':app:mergeDebugJavaResource', task ':app:checkDebugDuplicateClasses', task ':app:mergeExtDexDebug', task ':app:mergeLibDexDebug', task ':app:mergeProjectDexDebug', task ':app:mergeDebugJniLibFolders', task ':capacitor-android:mergeDebugJniLibFolders', task ':capacitor-android:mergeDebugNativeLibs', task ':capacitor-android:copyDebugJniLibsProjectOnly', task ':capacitor-app:mergeDebugJniLibFolders', task ':capacitor-app:mergeDebugNativeLibs', task ':capacitor-app:copyDebugJniLibsProjectOnly', task ':capacitor-browser:mergeDebugJniLibFolders', task ':capacitor-browser:mergeDebugNativeLibs', task ':capacitor-browser:copyDebugJniLibsProjectOnly', task ':capacitor-cordova-android-plugins:mergeDebugJniLibFolders', task ':capacitor-cordova-android-plugins:mergeDebugNativeLibs', task ':capacitor-cordova-android-plugins:copyDebugJniLibsProjectOnly', task ':capacitor-mlkit-barcode-scanning:mergeDebugJniLibFolders', task ':capacitor-mlkit-barcode-scanning:mergeDebugNativeLibs', task ':capacitor-mlkit-barcode-scanning:copyDebugJniLibsProjectOnly', task ':app:mergeDebugNativeLibs', task ':app:stripDebugDebugSymbols', task ':app:validateSigningDebug', task ':app:writeDebugAppMetadata', task ':app:writeDebugSigningConfigVersions', task ':app:packageDebug', task ':app:createDebugApkListingFileRedirect', task ':app:assembleDebug', task ':capacitor-android:checkDebugAarMetadata', task ':capacitor-android:stripDebugDebugSymbols', task ':capacitor-android:copyDebugJniLibsProjectAndLocalJars', task ':capacitor-android:extractDebugAnnotations', task ':capacitor-android:extractDeepLinksForAarDebug', task ':capacitor-android:mergeDebugGeneratedProguardFiles', task ':capacitor-android:mergeDebugConsumerProguardFiles', task ':capacitor-android:prepareDebugArtProfile', task ':capacitor-android:prepareLintJarForPublish', task ':capacitor-android:mergeDebugJavaResource', task ':capacitor-android:syncDebugLibJars', task ':capacitor-android:bundleDebugAar', task ':capacitor-android:assembleDebug', task ':capacitor-app:checkDebugAarMetadata', task ':capacitor-app:stripDebugDebugSymbols', task ':capacitor-app:copyDebugJniLibsProjectAndLocalJars', task ':capacitor-app:extractDebugAnnotations', task ':capacitor-app:extractDeepLinksForAarDebug', task ':capacitor-app:mergeDebugGeneratedProguardFiles', task ':capacitor-app:mergeDebugConsumerProguardFiles', task ':capacitor-app:prepareDebugArtProfile', task ':capacitor-app:prepareLintJarForPublish', task ':capacitor-app:mergeDebugJavaResource', task ':capacitor-app:syncDebugLibJars', task ':capacitor-app:bundleDebugAar', task ':capacitor-app:assembleDebug', task ':capacitor-browser:checkDebugAarMetadata', task ':capacitor-browser:stripDebugDebugSymbols', task ':capacitor-browser:copyDebugJniLibsProjectAndLocalJars', task ':capacitor-browser:extractDebugAnnotations', task ':capacitor-browser:extractDeepLinksForAarDebug', task ':capacitor-browser:mergeDebugGeneratedProguardFiles', task ':capacitor-browser:mergeDebugConsumerProguardFiles', task ':capacitor-browser:prepareDebugArtProfile', task ':capacitor-browser:prepareLintJarForPublish', task ':capacitor-browser:mergeDebugJavaResource', task ':capacitor-browser:syncDebugLibJars', task ':capacitor-browser:bundleDebugAar', task ':capacitor-browser:assembleDebug', task ':capacitor-cordova-android-plugins:checkDebugAarMetadata', task ':capacitor-cordova-android-plugins:stripDebugDebugSymbols', task ':capacitor-cordova-android-plugins:copyDebugJniLibsProjectAndLocalJars', task ':capacitor-cordova-android-plugins:extractDebugAnnotations', task ':capacitor-cordova-android-plugins:extractDeepLinksForAarDebug', task ':capacitor-cordova-android-plugins:mergeDebugGeneratedProguardFiles', task ':capacitor-cordova-android-plugins:mergeDebugConsumerProguardFiles', task ':capacitor-cordova-android-plugins:prepareDebugArtProfile', task ':capacitor-cordova-android-plugins:prepareLintJarForPublish', task ':capacitor-cordova-android-plugins:mergeDebugJavaResource', task ':capacitor-cordova-android-plugins:syncDebugLibJars', task ':capacitor-cordova-android-plugins:bundleDebugAar', task ':capacitor-cordova-android-plugins:assembleDebug', task ':capacitor-mlkit-barcode-scanning:checkDebugAarMetadata', task ':capacitor-mlkit-barcode-scanning:stripDebugDebugSymbols', task ':capacitor-mlkit-barcode-scanning:copyDebugJniLibsProjectAndLocalJars', task ':capacitor-mlkit-barcode-scanning:extractDebugAnnotations', task ':capacitor-mlkit-barcode-scanning:extractDeepLinksForAarDebug', task ':capacitor-mlkit-barcode-scanning:mergeDebugGeneratedProguardFiles', task ':capacitor-mlkit-barcode-scanning:mergeDebugConsumerProguardFiles', task ':capacitor-mlkit-barcode-scanning:prepareDebugArtProfile', task ':capacitor-mlkit-barcode-scanning:prepareLintJarForPublish', task ':capacitor-mlkit-barcode-scanning:mergeDebugJavaResource', task ':capacitor-mlkit-barcode-scanning:syncDebugLibJars', task ':capacitor-mlkit-barcode-scanning:bundleDebugAar', task ':capacitor-mlkit-barcode-scanning:assembleDebug']
+Tasks that were excluded: []
+work action Parameters of DexingWithClasspathTransform (Thread[Execution worker,5,main]) started.
+Resolve mutations for :capacitor-android:preBuild (Thread[Execution worker Thread 2,5,main]) started.
+Resolve mutations for :capacitor-app:preBuild (Thread[Execution worker Thread 3,5,main]) started.
+Resolve mutations for :capacitor-browser:preBuild (Thread[Execution worker Thread 4,5,main]) started.
+:capacitor-app:preBuild (Thread[Execution worker Thread 3,5,main]) started.
+:capacitor-android:preBuild (Thread[Execution worker Thread 2,5,main]) started.
+:capacitor-browser:preBuild (Thread[Execution worker Thread 4,5,main]) started.
+Resolve mutations for :capacitor-cordova-android-plugins:preBuild (Thread[Execution worker Thread 5,5,main]) started.
+Resolve mutations for :capacitor-mlkit-barcode-scanning:preBuild (Thread[Execution worker Thread 6,5,main]) started.
+:capacitor-cordova-android-plugins:preBuild (Thread[Execution worker Thread 5,5,main]) started.
+:capacitor-mlkit-barcode-scanning:preBuild (Thread[Execution worker Thread 6,5,main]) started.
+work action Parameters of DexingOutputSplitTransform (Thread[Execution worker,5,main]) started.
+work action org.gradle.api.internal.artifacts.transform.DefaultTransformUpstreamDependenciesResolver$FinalizeTransformDependenciesFromSelectedArtifacts$CalculateFinalDependencies@7eecc245 (Thread[Execution worker,5,main]) started.
+
+> Task :capacitor-cordova-android-plugins:preBuild UP-TO-DATE
+Skipping task ':capacitor-cordova-android-plugins:preBuild' as it has no actions.
+
+> Task :capacitor-android:preBuild UP-TO-DATE
+Skipping task ':capacitor-android:preBuild' as it has no actions.
+
+> Task :capacitor-browser:preBuild UP-TO-DATE
+Skipping task ':capacitor-browser:preBuild' as it has no actions.
+Resolve mutations for :capacitor-cordova-android-plugins:preDebugBuild (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :capacitor-app:preBuild UP-TO-DATE
+Skipping task ':capacitor-app:preBuild' as it has no actions.
+Resolve mutations for :capacitor-android:preDebugBuild (Thread[Execution worker Thread 2,5,main]) started.
+Resolve mutations for :capacitor-browser:preDebugBuild (Thread[Execution worker Thread 4,5,main]) started.
+Resolve mutations for :capacitor-app:preDebugBuild (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :capacitor-mlkit-barcode-scanning:preBuild UP-TO-DATE
+Skipping task ':capacitor-mlkit-barcode-scanning:preBuild' as it has no actions.
+:capacitor-cordova-android-plugins:preDebugBuild (Thread[Execution worker Thread 5,5,main]) started.
+:capacitor-android:preDebugBuild (Thread[Execution worker Thread 2,5,main]) started.
+:capacitor-browser:preDebugBuild (Thread[Execution worker Thread 6,5,main]) started.
+:capacitor-app:preDebugBuild (Thread[Execution worker Thread 3,5,main]) started.
+Resolve mutations for :capacitor-mlkit-barcode-scanning:preDebugBuild (Thread[Execution worker Thread 8,5,main]) started.
+
+> Task :capacitor-cordova-android-plugins:preDebugBuild UP-TO-DATE
+Skipping task ':capacitor-cordova-android-plugins:preDebugBuild' as it has no actions.
+
+> Task :capacitor-android:preDebugBuild UP-TO-DATE
+Skipping task ':capacitor-android:preDebugBuild' as it has no actions.
+
+> Task :capacitor-app:preDebugBuild UP-TO-DATE
+Skipping task ':capacitor-app:preDebugBuild' as it has no actions.
+
+> Task :capacitor-browser:preDebugBuild UP-TO-DATE
+Skipping task ':capacitor-browser:preDebugBuild' as it has no actions.
+Resolve mutations for :capacitor-android:writeDebugAarMetadata (Thread[Execution worker Thread 2,5,main]) started.
+Resolve mutations for :capacitor-cordova-android-plugins:writeDebugAarMetadata (Thread[Execution worker Thread 15,5,main]) started.
+Resolve mutations for :capacitor-app:writeDebugAarMetadata (Thread[Execution worker Thread 3,5,main]) started.
+:capacitor-cordova-android-plugins:writeDebugAarMetadata (Thread[Execution worker Thread 15,5,main]) started.
+:capacitor-app:writeDebugAarMetadata (Thread[Execution worker Thread 3,5,main]) started.
+:capacitor-android:writeDebugAarMetadata (Thread[Execution worker Thread 2,5,main]) started.
+Resolve mutations for :capacitor-browser:writeDebugAarMetadata (Thread[Execution worker Thread 6,5,main]) started.
+:capacitor-mlkit-barcode-scanning:preDebugBuild (Thread[Execution worker Thread 8,5,main]) started.
+
+> Task :capacitor-mlkit-barcode-scanning:preDebugBuild UP-TO-DATE
+Skipping task ':capacitor-mlkit-barcode-scanning:preDebugBuild' as it has no actions.
+:capacitor-browser:writeDebugAarMetadata (Thread[Execution worker Thread 6,5,main]) started.
+Resolve mutations for :capacitor-mlkit-barcode-scanning:writeDebugAarMetadata (Thread[Execution worker Thread 8,5,main]) started.
+:capacitor-mlkit-barcode-scanning:writeDebugAarMetadata (Thread[Execution worker Thread 8,5,main]) started.
+
+> Task :capacitor-android:writeDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':capacitor-android:writeDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':capacitor-android:writeDebugAarMetadata' as it is up-to-date.
+
+> Task :capacitor-cordova-android-plugins:writeDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':capacitor-cordova-android-plugins:writeDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':capacitor-cordova-android-plugins:writeDebugAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :capacitor-android) (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :capacitor-app:writeDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':capacitor-app:writeDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':capacitor-app:writeDebugAarMetadata' as it is up-to-date.
+Resolve mutations for :capacitor-android:processDebugNavigationResources (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :capacitor-browser:writeDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':capacitor-browser:writeDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':capacitor-browser:writeDebugAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :capacitor-cordova-android-plugins) (Thread[Execution worker Thread 15,5,main]) started.
+Resolve mutations for :capacitor-cordova-android-plugins:processDebugNavigationResources (Thread[Execution worker Thread 15,5,main]) started.
+work action resolve aar-metadata.properties (project :capacitor-browser) (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :capacitor-mlkit-barcode-scanning:writeDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':capacitor-mlkit-barcode-scanning:writeDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':capacitor-mlkit-barcode-scanning:writeDebugAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :capacitor-app) (Thread[Execution worker Thread 3,5,main]) started.
+Resolve mutations for :capacitor-browser:processDebugNavigationResources (Thread[Execution worker Thread 6,5,main]) started.
+:capacitor-cordova-android-plugins:processDebugNavigationResources (Thread[Execution worker Thread 8,5,main]) started.
+work action resolve aar-metadata.properties (project :capacitor-mlkit-barcode-scanning) (Thread[Execution worker Thread 15,5,main]) started.
+Resolve mutations for :capacitor-app:processDebugNavigationResources (Thread[Execution worker Thread 3,5,main]) started.
+Resolve mutations for :capacitor-mlkit-barcode-scanning:processDebugNavigationResources (Thread[Execution worker Thread 15,5,main]) started.
+:capacitor-android:processDebugNavigationResources (Thread[Execution worker Thread 2,5,main]) started.
+:capacitor-browser:processDebugNavigationResources (Thread[Execution worker Thread 6,5,main]) started.
+:capacitor-mlkit-barcode-scanning:processDebugNavigationResources (Thread[Execution worker Thread 10,5,main]) started.
+:capacitor-app:processDebugNavigationResources (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :capacitor-cordova-android-plugins:processDebugNavigationResources UP-TO-DATE
+Caching disabled for task ':capacitor-cordova-android-plugins:processDebugNavigationResources' because:
+  Build cache is disabled
+Skipping task ':capacitor-cordova-android-plugins:processDebugNavigationResources' as it is up-to-date.
+work action resolve debug (project :capacitor-cordova-android-plugins) (Thread[Execution worker Thread 8,5,main]) started.
+Resolve mutations for :capacitor-cordova-android-plugins:generateDebugResValues (Thread[Execution worker Thread 8,5,main]) started.
+:capacitor-cordova-android-plugins:generateDebugResValues (Thread[Execution worker Thread 15,5,main]) started.
+
+> Task :capacitor-browser:processDebugNavigationResources UP-TO-DATE
+Caching disabled for task ':capacitor-browser:processDebugNavigationResources' because:
+  Build cache is disabled
+Skipping task ':capacitor-browser:processDebugNavigationResources' as it is up-to-date.
+work action resolve debug (project :capacitor-browser) (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :capacitor-app:processDebugNavigationResources UP-TO-DATE
+Caching disabled for task ':capacitor-app:processDebugNavigationResources' because:
+  Build cache is disabled
+Skipping task ':capacitor-app:processDebugNavigationResources' as it is up-to-date.
+Resolve mutations for :capacitor-browser:generateDebugResValues (Thread[Execution worker Thread 12,5,main]) started.
+
+> Task :capacitor-mlkit-barcode-scanning:processDebugNavigationResources UP-TO-DATE
+Caching disabled for task ':capacitor-mlkit-barcode-scanning:processDebugNavigationResources' because:
+  Build cache is disabled
+Skipping task ':capacitor-mlkit-barcode-scanning:processDebugNavigationResources' as it is up-to-date.
+work action resolve debug (project :capacitor-app) (Thread[Execution worker Thread 14,5,main]) started.
+work action resolve debug (project :capacitor-mlkit-barcode-scanning) (Thread[Execution worker Thread 7,5,main]) started.
+Resolve mutations for :capacitor-app:generateDebugResValues (Thread[Execution worker Thread 11,5,main]) started.
+Resolve mutations for :capacitor-mlkit-barcode-scanning:generateDebugResValues (Thread[Execution worker Thread 7,5,main]) started.
+
+> Task :capacitor-android:processDebugNavigationResources UP-TO-DATE
+Caching disabled for task ':capacitor-android:processDebugNavigationResources' because:
+  Build cache is disabled
+Skipping task ':capacitor-android:processDebugNavigationResources' as it is up-to-date.
+work action resolve debug (project :capacitor-android) (Thread[Execution worker Thread 2,5,main]) started.
+:capacitor-mlkit-barcode-scanning:generateDebugResValues (Thread[Execution worker Thread 7,5,main]) started.
+
+> Task :capacitor-cordova-android-plugins:generateDebugResValues UP-TO-DATE
+Caching disabled for task ':capacitor-cordova-android-plugins:generateDebugResValues' because:
+  Build cache is disabled
+Skipping task ':capacitor-cordova-android-plugins:generateDebugResValues' as it is up-to-date.
+:capacitor-browser:generateDebugResValues (Thread[Execution worker Thread 12,5,main]) started.
+Resolve mutations for :capacitor-cordova-android-plugins:generateDebugResources (Thread[Execution worker Thread 15,5,main]) started.
+Resolve mutations for :capacitor-android:generateDebugResValues (Thread[Execution worker Thread 2,5,main]) started.
+:capacitor-app:generateDebugResValues (Thread[Execution worker Thread 11,5,main]) started.
+:capacitor-cordova-android-plugins:generateDebugResources (Thread[Execution worker Thread 15,5,main]) started.
+:capacitor-android:generateDebugResValues (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :capacitor-mlkit-barcode-scanning:generateDebugResValues UP-TO-DATE
+Caching disabled for task ':capacitor-mlkit-barcode-scanning:generateDebugResValues' because:
+  Build cache is disabled
+Skipping task ':capacitor-mlkit-barcode-scanning:generateDebugResValues' as it is up-to-date.
+
+> Task :capacitor-browser:generateDebugResValues UP-TO-DATE
+Caching disabled for task ':capacitor-browser:generateDebugResValues' because:
+  Build cache is disabled
+Skipping task ':capacitor-browser:generateDebugResValues' as it is up-to-date.
+
+> Task :capacitor-cordova-android-plugins:generateDebugResources UP-TO-DATE
+Caching disabled for task ':capacitor-cordova-android-plugins:generateDebugResources' because:
+  Build cache is disabled
+Skipping task ':capacitor-cordova-android-plugins:generateDebugResources' as it is up-to-date.
+
+> Task :capacitor-android:generateDebugResValues UP-TO-DATE
+Caching disabled for task ':capacitor-android:generateDebugResValues' because:
+  Build cache is disabled
+Skipping task ':capacitor-android:generateDebugResValues' as it is up-to-date.
+Resolve mutations for :capacitor-mlkit-barcode-scanning:generateDebugResources (Thread[Execution worker Thread 7,5,main]) started.
+Resolve mutations for :capacitor-cordova-android-plugins:packageDebugResources (Thread[Execution worker Thread 2,5,main]) started.
+Resolve mutations for :capacitor-android:generateDebugResources (Thread[Execution worker Thread 15,5,main]) started.
+Resolve mutations for :capacitor-browser:generateDebugResources (Thread[Execution worker Thread 12,5,main]) started.
+:capacitor-mlkit-barcode-scanning:generateDebugResources (Thread[Execution worker Thread 7,5,main]) started.
+
+> Task :capacitor-app:generateDebugResValues UP-TO-DATE
+Caching disabled for task ':capacitor-app:generateDebugResValues' because:
+  Build cache is disabled
+Skipping task ':capacitor-app:generateDebugResValues' as it is up-to-date.
+:capacitor-android:generateDebugResources (Thread[included builds,5,main]) started.
+Resolve mutations for :capacitor-app:generateDebugResources (Thread[Execution worker Thread 11,5,main]) started.
+:capacitor-cordova-android-plugins:packageDebugResources (Thread[Execution worker Thread 2,5,main]) started.
+:capacitor-browser:generateDebugResources (Thread[Execution worker Thread 12,5,main]) started.
+:capacitor-app:generateDebugResources (Thread[Execution worker Thread 11,5,main]) started.
+
+> Task :capacitor-mlkit-barcode-scanning:generateDebugResources UP-TO-DATE
+Caching disabled for task ':capacitor-mlkit-barcode-scanning:generateDebugResources' because:
+  Build cache is disabled
+Skipping task ':capacitor-mlkit-barcode-scanning:generateDebugResources' as it is up-to-date.
+Resolve mutations for :capacitor-mlkit-barcode-scanning:packageDebugResources (Thread[Execution worker Thread 7,5,main]) started.
+
+> Task :capacitor-browser:generateDebugResources UP-TO-DATE
+Caching disabled for task ':capacitor-browser:generateDebugResources' because:
+  Build cache is disabled
+Skipping task ':capacitor-browser:generateDebugResources' as it is up-to-date.
+
+> Task :capacitor-android:generateDebugResources UP-TO-DATE
+Caching disabled for task ':capacitor-android:generateDebugResources' because:
+  Build cache is disabled
+Skipping task ':capacitor-android:generateDebugResources' as it is up-to-date.
+Resolve mutations for :capacitor-android:packageDebugResources (Thread[Execution worker Thread 12,5,main]) started.
+Resolve mutations for :capacitor-browser:packageDebugResources (Thread[included builds,5,main]) started.
+
+> Task :capacitor-app:generateDebugResources UP-TO-DATE
+Caching disabled for task ':capacitor-app:generateDebugResources' because:
+  Build cache is disabled
+Skipping task ':capacitor-app:generateDebugResources' as it is up-to-date.
+:capacitor-mlkit-barcode-scanning:packageDebugResources (Thread[Execution worker Thread 7,5,main]) started.
+Resolve mutations for :capacitor-app:packageDebugResources (Thread[Execution worker Thread 11,5,main]) started.
+
+> Task :capacitor-cordova-android-plugins:packageDebugResources UP-TO-DATE
+Caching disabled for task ':capacitor-cordova-android-plugins:packageDebugResources' because:
+  Build cache is disabled
+Skipping task ':capacitor-cordova-android-plugins:packageDebugResources' as it is up-to-date.
+:capacitor-android:packageDebugResources (Thread[Execution worker Thread 8,5,main]) started.
+work action resolve packageDebugResources (project :capacitor-cordova-android-plugins) (Thread[Execution worker Thread 2,5,main]) started.
+:capacitor-browser:packageDebugResources (Thread[included builds,5,main]) started.
+Resolve mutations for :capacitor-cordova-android-plugins:extractDeepLinksDebug (Thread[Execution worker Thread 2,5,main]) started.
+:capacitor-app:packageDebugResources (Thread[Execution worker Thread 14,5,main]) started.
+:capacitor-cordova-android-plugins:extractDeepLinksDebug (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :capacitor-cordova-android-plugins:extractDeepLinksDebug UP-TO-DATE
+Caching disabled for task ':capacitor-cordova-android-plugins:extractDeepLinksDebug' because:
+  Build cache is disabled
+Skipping task ':capacitor-cordova-android-plugins:extractDeepLinksDebug' as it is up-to-date.
+work action resolve navigation.json (project :capacitor-cordova-android-plugins) (Thread[Execution worker Thread 2,5,main]) started.
+Resolve mutations for :capacitor-cordova-android-plugins:processDebugManifest (Thread[Execution worker Thread 2,5,main]) started.
+:capacitor-cordova-android-plugins:processDebugManifest (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :capacitor-android:packageDebugResources UP-TO-DATE
+Caching disabled for task ':capacitor-android:packageDebugResources' because:
+  Build cache is disabled
+Skipping task ':capacitor-android:packageDebugResources' as it is up-to-date.
+work action resolve packageDebugResources (project :capacitor-android) (Thread[Execution worker Thread 8,5,main]) started.
+
+> Task :capacitor-browser:packageDebugResources UP-TO-DATE
+Caching disabled for task ':capacitor-browser:packageDebugResources' because:
+  Build cache is disabled
+Skipping task ':capacitor-browser:packageDebugResources' as it is up-to-date.
+Resolve mutations for :capacitor-android:extractDeepLinksDebug (Thread[Execution worker Thread 8,5,main]) started.
+work action resolve packageDebugResources (project :capacitor-browser) (Thread[included builds,5,main]) started.
+Resolve mutations for :capacitor-browser:extractDeepLinksDebug (Thread[included builds,5,main]) started.
+:capacitor-android:extractDeepLinksDebug (Thread[Execution worker Thread 8,5,main]) started.
+:capacitor-browser:extractDeepLinksDebug (Thread[included builds,5,main]) started.
+
+> Task :capacitor-browser:extractDeepLinksDebug UP-TO-DATE
+Caching disabled for task ':capacitor-browser:extractDeepLinksDebug' because:
+  Build cache is disabled
+Skipping task ':capacitor-browser:extractDeepLinksDebug' as it is up-to-date.
+
+> Task :capacitor-android:extractDeepLinksDebug UP-TO-DATE
+Caching disabled for task ':capacitor-android:extractDeepLinksDebug' because:
+  Build cache is disabled
+Skipping task ':capacitor-android:extractDeepLinksDebug' as it is up-to-date.
+work action resolve navigation.json (project :capacitor-browser) (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :capacitor-cordova-android-plugins:processDebugManifest UP-TO-DATE
+Caching disabled for task ':capacitor-cordova-android-plugins:processDebugManifest' because:
+  Build cache is disabled
+Skipping task ':capacitor-cordova-android-plugins:processDebugManifest' as it is up-to-date.
+Resolve mutations for :capacitor-browser:processDebugManifest (Thread[Execution worker Thread 4,5,main]) started.
+work action resolve AndroidManifest.xml (project :capacitor-cordova-android-plugins) (Thread[Execution worker Thread 15,5,main]) started.
+:capacitor-browser:processDebugManifest (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :capacitor-app:packageDebugResources UP-TO-DATE
+Caching disabled for task ':capacitor-app:packageDebugResources' because:
+  Build cache is disabled
+Skipping task ':capacitor-app:packageDebugResources' as it is up-to-date.
+Resolve mutations for :capacitor-cordova-android-plugins:compileDebugLibraryResources (Thread[Execution worker Thread 15,5,main]) started.
+
+> Task :capacitor-mlkit-barcode-scanning:packageDebugResources UP-TO-DATE
+Caching disabled for task ':capacitor-mlkit-barcode-scanning:packageDebugResources' because:
+  Build cache is disabled
+Skipping task ':capacitor-mlkit-barcode-scanning:packageDebugResources' as it is up-to-date.
+work action resolve packageDebugResources (project :capacitor-app) (Thread[Execution worker Thread 14,5,main]) started.
+work action resolve navigation.json (project :capacitor-android) (Thread[Execution worker Thread 8,5,main]) started.
+Resolve mutations for :capacitor-app:extractDeepLinksDebug (Thread[Execution worker Thread 14,5,main]) started.
+Resolve mutations for :capacitor-android:processDebugManifest (Thread[Execution worker Thread 8,5,main]) started.
+work action resolve packageDebugResources (project :capacitor-mlkit-barcode-scanning) (Thread[Execution worker Thread 7,5,main]) started.
+:capacitor-app:extractDeepLinksDebug (Thread[Execution worker Thread 14,5,main]) started.
+:capacitor-android:processDebugManifest (Thread[Execution worker Thread 8,5,main]) started.
+Resolve mutations for :capacitor-mlkit-barcode-scanning:extractDeepLinksDebug (Thread[Execution worker Thread 7,5,main]) started.
+:capacitor-cordova-android-plugins:compileDebugLibraryResources (Thread[Execution worker Thread 15,5,main]) started.
+:capacitor-mlkit-barcode-scanning:extractDeepLinksDebug (Thread[Execution worker Thread 7,5,main]) started.
+
+> Task :capacitor-browser:processDebugManifest UP-TO-DATE
+Caching disabled for task ':capacitor-browser:processDebugManifest' because:
+  Build cache is disabled
+Skipping task ':capacitor-browser:processDebugManifest' as it is up-to-date.
+work action resolve AndroidManifest.xml (project :capacitor-browser) (Thread[Execution worker Thread 4,5,main]) started.
+Resolve mutations for :capacitor-browser:compileDebugLibraryResources (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :capacitor-cordova-android-plugins:compileDebugLibraryResources UP-TO-DATE
+Caching disabled for task ':capacitor-cordova-android-plugins:compileDebugLibraryResources' because:
+  Build cache is disabled
+Skipping task ':capacitor-cordova-android-plugins:compileDebugLibraryResources' as it is up-to-date.
+
+> Task :capacitor-app:extractDeepLinksDebug UP-TO-DATE
+Caching disabled for task ':capacitor-app:extractDeepLinksDebug' because:
+  Build cache is disabled
+Skipping task ':capacitor-app:extractDeepLinksDebug' as it is up-to-date.
+work action resolve out (project :capacitor-cordova-android-plugins) (Thread[Execution worker Thread 9,5,main]) started.
+work action resolve navigation.json (project :capacitor-app) (Thread[Execution worker Thread 2,5,main]) started.
+Resolve mutations for :capacitor-cordova-android-plugins:parseDebugLocalResources (Thread[Execution worker Thread 11,5,main]) started.
+Resolve mutations for :capacitor-app:processDebugManifest (Thread[Execution worker Thread 2,5,main]) started.
+:capacitor-browser:compileDebugLibraryResources (Thread[Execution worker Thread 10,5,main]) started.
+
+> Task :capacitor-mlkit-barcode-scanning:extractDeepLinksDebug UP-TO-DATE
+Caching disabled for task ':capacitor-mlkit-barcode-scanning:extractDeepLinksDebug' because:
+  Build cache is disabled
+Skipping task ':capacitor-mlkit-barcode-scanning:extractDeepLinksDebug' as it is up-to-date.
+:capacitor-cordova-android-plugins:parseDebugLocalResources (Thread[Execution worker Thread 11,5,main]) started.
+work action resolve navigation.json (project :capacitor-mlkit-barcode-scanning) (Thread[Execution worker Thread 7,5,main]) started.
+Resolve mutations for :capacitor-mlkit-barcode-scanning:processDebugManifest (Thread[Execution worker Thread 7,5,main]) started.
+
+> Task :capacitor-android:processDebugManifest UP-TO-DATE
+Caching disabled for task ':capacitor-android:processDebugManifest' because:
+  Build cache is disabled
+Skipping task ':capacitor-android:processDebugManifest' as it is up-to-date.
+work action resolve AndroidManifest.xml (project :capacitor-android) (Thread[Execution worker Thread 8,5,main]) started.
+:capacitor-mlkit-barcode-scanning:processDebugManifest (Thread[Execution worker Thread 7,5,main]) started.
+:capacitor-app:processDebugManifest (Thread[Execution worker Thread 2,5,main]) started.
+Resolve mutations for :capacitor-android:compileDebugLibraryResources (Thread[Execution worker Thread 8,5,main]) started.
+:capacitor-android:compileDebugLibraryResources (Thread[Execution worker Thread 8,5,main]) started.
+
+> Task :capacitor-browser:compileDebugLibraryResources UP-TO-DATE
+Caching disabled for task ':capacitor-browser:compileDebugLibraryResources' because:
+  Build cache is disabled
+Skipping task ':capacitor-browser:compileDebugLibraryResources' as it is up-to-date.
+work action resolve out (project :capacitor-browser) (Thread[Execution worker Thread 10,5,main]) started.
+Resolve mutations for :capacitor-browser:parseDebugLocalResources (Thread[Execution worker Thread 4,5,main]) started.
+:capacitor-browser:parseDebugLocalResources (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :capacitor-android:compileDebugLibraryResources UP-TO-DATE
+Caching disabled for task ':capacitor-android:compileDebugLibraryResources' because:
+  Build cache is disabled
+Skipping task ':capacitor-android:compileDebugLibraryResources' as it is up-to-date.
+work action resolve out (project :capacitor-android) (Thread[Execution worker Thread 8,5,main]) started.
+Resolve mutations for :capacitor-android:parseDebugLocalResources (Thread[Execution worker Thread 8,5,main]) started.
+:capacitor-android:parseDebugLocalResources (Thread[Execution worker Thread 8,5,main]) started.
+
+> Task :capacitor-app:processDebugManifest UP-TO-DATE
+Caching disabled for task ':capacitor-app:processDebugManifest' because:
+  Build cache is disabled
+Skipping task ':capacitor-app:processDebugManifest' as it is up-to-date.
+
+> Task :capacitor-mlkit-barcode-scanning:processDebugManifest UP-TO-DATE
+Caching disabled for task ':capacitor-mlkit-barcode-scanning:processDebugManifest' because:
+  Build cache is disabled
+Skipping task ':capacitor-mlkit-barcode-scanning:processDebugManifest' as it is up-to-date.
+work action resolve AndroidManifest.xml (project :capacitor-app) (Thread[Execution worker Thread 2,5,main]) started.
+Resolve mutations for :capacitor-app:compileDebugLibraryResources (Thread[Execution worker Thread 2,5,main]) started.
+work action resolve AndroidManifest.xml (project :capacitor-mlkit-barcode-scanning) (Thread[Execution worker Thread 7,5,main]) started.
+Resolve mutations for :capacitor-mlkit-barcode-scanning:compileDebugLibraryResources (Thread[Execution worker Thread 7,5,main]) started.
+:capacitor-app:compileDebugLibraryResources (Thread[Execution worker Thread 13,5,main]) started.
+:capacitor-mlkit-barcode-scanning:compileDebugLibraryResources (Thread[Execution worker Thread 7,5,main]) started.
+
+> Task :capacitor-app:compileDebugLibraryResources UP-TO-DATE
+Caching disabled for task ':capacitor-app:compileDebugLibraryResources' because:
+  Build cache is disabled
+Skipping task ':capacitor-app:compileDebugLibraryResources' as it is up-to-date.
+
+> Task :capacitor-mlkit-barcode-scanning:compileDebugLibraryResources UP-TO-DATE
+Caching disabled for task ':capacitor-mlkit-barcode-scanning:compileDebugLibraryResources' because:
+  Build cache is disabled
+Skipping task ':capacitor-mlkit-barcode-scanning:compileDebugLibraryResources' as it is up-to-date.
+work action resolve out (project :capacitor-app) (Thread[Execution worker Thread 7,5,main]) started.
+work action resolve out (project :capacitor-mlkit-barcode-scanning) (Thread[Execution worker Thread 10,5,main]) started.
+Resolve mutations for :capacitor-app:parseDebugLocalResources (Thread[Execution worker Thread 12,5,main]) started.
+Resolve mutations for :capacitor-mlkit-barcode-scanning:parseDebugLocalResources (Thread[Execution worker Thread 10,5,main]) started.
+:capacitor-app:parseDebugLocalResources (Thread[Execution worker Thread 12,5,main]) started.
+:capacitor-mlkit-barcode-scanning:parseDebugLocalResources (Thread[Execution worker Thread 10,5,main]) started.
+
+> Task :capacitor-cordova-android-plugins:parseDebugLocalResources UP-TO-DATE
+Caching disabled for task ':capacitor-cordova-android-plugins:parseDebugLocalResources' because:
+  Build cache is disabled
+Skipping task ':capacitor-cordova-android-plugins:parseDebugLocalResources' as it is up-to-date.
+Resolve mutations for :capacitor-cordova-android-plugins:generateDebugRFile (Thread[Execution worker Thread 11,5,main]) started.
+:capacitor-cordova-android-plugins:generateDebugRFile (Thread[Execution worker Thread 11,5,main]) started.
+
+> Task :capacitor-browser:parseDebugLocalResources UP-TO-DATE
+Caching disabled for task ':capacitor-browser:parseDebugLocalResources' because:
+  Build cache is disabled
+Skipping task ':capacitor-browser:parseDebugLocalResources' as it is up-to-date.
+Resolve mutations for :capacitor-browser:generateDebugRFile (Thread[Execution worker Thread 6,5,main]) started.
+:capacitor-browser:generateDebugRFile (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :capacitor-cordova-android-plugins:generateDebugRFile UP-TO-DATE
+Caching disabled for task ':capacitor-cordova-android-plugins:generateDebugRFile' because:
+  Build cache is disabled
+Skipping task ':capacitor-cordova-android-plugins:generateDebugRFile' as it is up-to-date.
+work action resolve package-aware-r.txt (project :capacitor-cordova-android-plugins) (Thread[Execution worker Thread 11,5,main]) started.
+Resolve mutations for :capacitor-cordova-android-plugins:javaPreCompileDebug (Thread[Execution worker Thread 4,5,main]) started.
+:capacitor-cordova-android-plugins:javaPreCompileDebug (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :capacitor-browser:generateDebugRFile UP-TO-DATE
+Caching disabled for task ':capacitor-browser:generateDebugRFile' because:
+  Build cache is disabled
+Skipping task ':capacitor-browser:generateDebugRFile' as it is up-to-date.
+work action resolve package-aware-r.txt (project :capacitor-browser) (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :capacitor-cordova-android-plugins:javaPreCompileDebug UP-TO-DATE
+Caching disabled for task ':capacitor-cordova-android-plugins:javaPreCompileDebug' because:
+  Build cache is disabled
+Skipping task ':capacitor-cordova-android-plugins:javaPreCompileDebug' as it is up-to-date.
+Resolve mutations for :capacitor-browser:javaPreCompileDebug (Thread[Execution worker Thread 6,5,main]) started.
+Resolve mutations for :capacitor-cordova-android-plugins:compileDebugJavaWithJavac (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :capacitor-mlkit-barcode-scanning:parseDebugLocalResources UP-TO-DATE
+Caching disabled for task ':capacitor-mlkit-barcode-scanning:parseDebugLocalResources' because:
+  Build cache is disabled
+Skipping task ':capacitor-mlkit-barcode-scanning:parseDebugLocalResources' as it is up-to-date.
+:capacitor-browser:javaPreCompileDebug (Thread[Execution worker Thread 9,5,main]) started.
+Resolve mutations for :capacitor-mlkit-barcode-scanning:generateDebugRFile (Thread[Execution worker Thread 10,5,main]) started.
+:capacitor-mlkit-barcode-scanning:generateDebugRFile (Thread[Execution worker Thread 10,5,main]) started.
+
+> Task :capacitor-android:parseDebugLocalResources UP-TO-DATE
+Caching disabled for task ':capacitor-android:parseDebugLocalResources' because:
+  Build cache is disabled
+Skipping task ':capacitor-android:parseDebugLocalResources' as it is up-to-date.
+Resolve mutations for :capacitor-android:generateDebugRFile (Thread[Execution worker Thread 8,5,main]) started.
+
+> Task :capacitor-browser:javaPreCompileDebug UP-TO-DATE
+Caching disabled for task ':capacitor-browser:javaPreCompileDebug' because:
+  Build cache is disabled
+Skipping task ':capacitor-browser:javaPreCompileDebug' as it is up-to-date.
+:capacitor-android:generateDebugRFile (Thread[Execution worker Thread 8,5,main]) started.
+
+> Task :capacitor-app:parseDebugLocalResources UP-TO-DATE
+Caching disabled for task ':capacitor-app:parseDebugLocalResources' because:
+  Build cache is disabled
+Skipping task ':capacitor-app:parseDebugLocalResources' as it is up-to-date.
+Resolve mutations for :capacitor-browser:mergeDebugShaders (Thread[Execution worker Thread 9,5,main]) started.
+Resolve mutations for :capacitor-app:generateDebugRFile (Thread[Execution worker Thread 12,5,main]) started.
+:capacitor-app:generateDebugRFile (Thread[Execution worker Thread 12,5,main]) started.
+
+> Task :capacitor-mlkit-barcode-scanning:generateDebugRFile UP-TO-DATE
+Caching disabled for task ':capacitor-mlkit-barcode-scanning:generateDebugRFile' because:
+  Build cache is disabled
+Skipping task ':capacitor-mlkit-barcode-scanning:generateDebugRFile' as it is up-to-date.
+work action resolve package-aware-r.txt (project :capacitor-mlkit-barcode-scanning) (Thread[Execution worker Thread 10,5,main]) started.
+Resolve mutations for :capacitor-mlkit-barcode-scanning:javaPreCompileDebug (Thread[Execution worker Thread 10,5,main]) started.
+:capacitor-mlkit-barcode-scanning:javaPreCompileDebug (Thread[Execution worker Thread 10,5,main]) started.
+:capacitor-cordova-android-plugins:compileDebugJavaWithJavac (Thread[Execution worker Thread 4,5,main]) started.
+:capacitor-browser:mergeDebugShaders (Thread[Execution worker Thread 9,5,main]) started.
+
+> Task :capacitor-mlkit-barcode-scanning:javaPreCompileDebug UP-TO-DATE
+Caching disabled for task ':capacitor-mlkit-barcode-scanning:javaPreCompileDebug' because:
+  Build cache is disabled
+Skipping task ':capacitor-mlkit-barcode-scanning:javaPreCompileDebug' as it is up-to-date.
+
+> Task :capacitor-app:generateDebugRFile UP-TO-DATE
+Caching disabled for task ':capacitor-app:generateDebugRFile' because:
+  Build cache is disabled
+Skipping task ':capacitor-app:generateDebugRFile' as it is up-to-date.
+
+> Task :capacitor-android:generateDebugRFile UP-TO-DATE
+Caching disabled for task ':capacitor-android:generateDebugRFile' because:
+  Build cache is disabled
+Skipping task ':capacitor-android:generateDebugRFile' as it is up-to-date.
+work action resolve package-aware-r.txt (project :capacitor-app) (Thread[Execution worker Thread 10,5,main]) started.
+Resolve mutations for :capacitor-mlkit-barcode-scanning:mergeDebugShaders (Thread[Execution worker Thread 12,5,main]) started.
+Resolve mutations for :capacitor-app:javaPreCompileDebug (Thread[Execution worker Thread 10,5,main]) started.
+:capacitor-app:javaPreCompileDebug (Thread[Execution worker Thread 10,5,main]) started.
+:capacitor-mlkit-barcode-scanning:mergeDebugShaders (Thread[Execution worker Thread 13,5,main]) started.
+work action resolve package-aware-r.txt (project :capacitor-android) (Thread[Execution worker Thread 8,5,main]) started.
+Resolve mutations for :capacitor-android:javaPreCompileDebug (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :capacitor-cordova-android-plugins:compileDebugJavaWithJavac NO-SOURCE
+Skipping task ':capacitor-cordova-android-plugins:compileDebugJavaWithJavac' as it has no source files and no previous output files.
+:capacitor-android:javaPreCompileDebug (Thread[Execution worker Thread 6,5,main]) started.
+Resolve mutations for :capacitor-cordova-android-plugins:bundleLibCompileToJarDebug (Thread[Execution worker Thread 4,5,main]) started.
+:capacitor-cordova-android-plugins:bundleLibCompileToJarDebug (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :capacitor-app:javaPreCompileDebug UP-TO-DATE
+Caching disabled for task ':capacitor-app:javaPreCompileDebug' because:
+  Build cache is disabled
+Skipping task ':capacitor-app:javaPreCompileDebug' as it is up-to-date.
+
+> Task :capacitor-mlkit-barcode-scanning:mergeDebugShaders UP-TO-DATE
+Caching disabled for task ':capacitor-mlkit-barcode-scanning:mergeDebugShaders' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':capacitor-mlkit-barcode-scanning:mergeDebugShaders' as it is up-to-date.
+
+> Task :capacitor-browser:mergeDebugShaders UP-TO-DATE
+Caching disabled for task ':capacitor-browser:mergeDebugShaders' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':capacitor-browser:mergeDebugShaders' as it is up-to-date.
+
+> Task :capacitor-cordova-android-plugins:bundleLibCompileToJarDebug UP-TO-DATE
+Caching disabled for task ':capacitor-cordova-android-plugins:bundleLibCompileToJarDebug' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':capacitor-cordova-android-plugins:bundleLibCompileToJarDebug' as it is up-to-date.
+Resolve mutations for :capacitor-app:mergeDebugShaders (Thread[Execution worker Thread 10,5,main]) started.
+Resolve mutations for :capacitor-mlkit-barcode-scanning:compileDebugShaders (Thread[Execution worker Thread 7,5,main]) started.
+Resolve mutations for :capacitor-browser:compileDebugShaders (Thread[Execution worker Thread 13,5,main]) started.
+
+> Task :capacitor-android:javaPreCompileDebug UP-TO-DATE
+Caching disabled for task ':capacitor-android:javaPreCompileDebug' because:
+  Build cache is disabled
+Skipping task ':capacitor-android:javaPreCompileDebug' as it is up-to-date.
+:capacitor-app:mergeDebugShaders (Thread[Execution worker Thread 10,5,main]) started.
+work action resolve classes.jar (project :capacitor-cordova-android-plugins) (Thread[Execution worker Thread 4,5,main]) started.
+:capacitor-mlkit-barcode-scanning:compileDebugShaders (Thread[Execution worker Thread 3,5,main]) started.
+Resolve mutations for :capacitor-android:compileDebugJavaWithJavac (Thread[Execution worker Thread 6,5,main]) started.
+Resolve mutations for :capacitor-cordova-android-plugins:mergeDebugShaders (Thread[Execution worker Thread 4,5,main]) started.
+:capacitor-browser:compileDebugShaders (Thread[Execution worker Thread 13,5,main]) started.
+:capacitor-cordova-android-plugins:mergeDebugShaders (Thread[Execution worker Thread 9,5,main]) started.
+:capacitor-android:compileDebugJavaWithJavac (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :capacitor-mlkit-barcode-scanning:compileDebugShaders NO-SOURCE
+Skipping task ':capacitor-mlkit-barcode-scanning:compileDebugShaders' as it has no source files and no previous output files.
+
+> Task :capacitor-browser:compileDebugShaders NO-SOURCE
+Skipping task ':capacitor-browser:compileDebugShaders' as it has no source files and no previous output files.
+Resolve mutations for :capacitor-browser:generateDebugAssets (Thread[Execution worker Thread 3,5,main]) started.
+Resolve mutations for :capacitor-mlkit-barcode-scanning:generateDebugAssets (Thread[Execution worker Thread 13,5,main]) started.
+:capacitor-browser:generateDebugAssets (Thread[Execution worker Thread 14,5,main]) started.
+:capacitor-mlkit-barcode-scanning:generateDebugAssets (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :capacitor-browser:generateDebugAssets UP-TO-DATE
+Skipping task ':capacitor-browser:generateDebugAssets' as it has no actions.
+
+> Task :capacitor-mlkit-barcode-scanning:generateDebugAssets UP-TO-DATE
+Skipping task ':capacitor-mlkit-barcode-scanning:generateDebugAssets' as it has no actions.
+Resolve mutations for :capacitor-browser:mergeDebugAssets (Thread[Execution worker Thread 14,5,main]) started.
+
+> Task :capacitor-cordova-android-plugins:mergeDebugShaders UP-TO-DATE
+Caching disabled for task ':capacitor-cordova-android-plugins:mergeDebugShaders' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':capacitor-cordova-android-plugins:mergeDebugShaders' as it is up-to-date.
+
+> Task :capacitor-app:mergeDebugShaders UP-TO-DATE
+Caching disabled for task ':capacitor-app:mergeDebugShaders' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':capacitor-app:mergeDebugShaders' as it is up-to-date.
+Resolve mutations for :capacitor-mlkit-barcode-scanning:mergeDebugAssets (Thread[Execution worker Thread 3,5,main]) started.
+Resolve mutations for :capacitor-app:compileDebugShaders (Thread[Execution worker Thread 9,5,main]) started.
+Resolve mutations for :capacitor-cordova-android-plugins:compileDebugShaders (Thread[Execution worker Thread 10,5,main]) started.
+:capacitor-browser:mergeDebugAssets (Thread[Execution worker Thread 3,5,main]) started.
+:capacitor-mlkit-barcode-scanning:mergeDebugAssets (Thread[Execution worker Thread 14,5,main]) started.
+:capacitor-app:compileDebugShaders (Thread[Execution worker Thread 9,5,main]) started.
+:capacitor-cordova-android-plugins:compileDebugShaders (Thread[Execution worker Thread 10,5,main]) started.
+
+> Task :capacitor-app:compileDebugShaders NO-SOURCE
+Skipping task ':capacitor-app:compileDebugShaders' as it has no source files and no previous output files.
+Resolve mutations for :capacitor-app:generateDebugAssets (Thread[Execution worker Thread 9,5,main]) started.
+:capacitor-app:generateDebugAssets (Thread[Execution worker Thread 9,5,main]) started.
+
+> Task :capacitor-app:generateDebugAssets UP-TO-DATE
+Skipping task ':capacitor-app:generateDebugAssets' as it has no actions.
+Resolve mutations for :capacitor-app:mergeDebugAssets (Thread[Execution worker Thread 9,5,main]) started.
+
+> Task :capacitor-cordova-android-plugins:compileDebugShaders NO-SOURCE
+Skipping task ':capacitor-cordova-android-plugins:compileDebugShaders' as it has no source files and no previous output files.
+:capacitor-app:mergeDebugAssets (Thread[Execution worker Thread 9,5,main]) started.
+Resolve mutations for :capacitor-cordova-android-plugins:generateDebugAssets (Thread[Execution worker Thread 10,5,main]) started.
+:capacitor-cordova-android-plugins:generateDebugAssets (Thread[Execution worker Thread 10,5,main]) started.
+
+> Task :capacitor-cordova-android-plugins:generateDebugAssets UP-TO-DATE
+Skipping task ':capacitor-cordova-android-plugins:generateDebugAssets' as it has no actions.
+Resolve mutations for :capacitor-cordova-android-plugins:mergeDebugAssets (Thread[Execution worker Thread 10,5,main]) started.
+
+> Task :capacitor-mlkit-barcode-scanning:mergeDebugAssets UP-TO-DATE
+Caching disabled for task ':capacitor-mlkit-barcode-scanning:mergeDebugAssets' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':capacitor-mlkit-barcode-scanning:mergeDebugAssets' as it is up-to-date.
+:capacitor-cordova-android-plugins:mergeDebugAssets (Thread[Execution worker Thread 10,5,main]) started.
+work action resolve mergeDebugAssets (project :capacitor-mlkit-barcode-scanning) (Thread[Execution worker Thread 14,5,main]) started.
+Resolve mutations for :capacitor-mlkit-barcode-scanning:processDebugJavaRes (Thread[Execution worker Thread 14,5,main]) started.
+:capacitor-mlkit-barcode-scanning:processDebugJavaRes (Thread[Execution worker Thread 14,5,main]) started.
+
+> Task :capacitor-app:mergeDebugAssets UP-TO-DATE
+Caching disabled for task ':capacitor-app:mergeDebugAssets' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':capacitor-app:mergeDebugAssets' as it is up-to-date.
+
+> Task :capacitor-browser:mergeDebugAssets UP-TO-DATE
+Caching disabled for task ':capacitor-browser:mergeDebugAssets' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':capacitor-browser:mergeDebugAssets' as it is up-to-date.
+work action resolve mergeDebugAssets (project :capacitor-app) (Thread[Execution worker Thread 9,5,main]) started.
+work action resolve mergeDebugAssets (project :capacitor-browser) (Thread[Execution worker Thread 3,5,main]) started.
+Resolve mutations for :capacitor-browser:processDebugJavaRes (Thread[Execution worker Thread 3,5,main]) started.
+:capacitor-browser:processDebugJavaRes (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :capacitor-cordova-android-plugins:mergeDebugAssets UP-TO-DATE
+Caching disabled for task ':capacitor-cordova-android-plugins:mergeDebugAssets' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':capacitor-cordova-android-plugins:mergeDebugAssets' as it is up-to-date.
+work action resolve mergeDebugAssets (project :capacitor-cordova-android-plugins) (Thread[Execution worker Thread 10,5,main]) started.
+Resolve mutations for :capacitor-cordova-android-plugins:bundleLibRuntimeToJarDebug (Thread[Execution worker Thread 10,5,main]) started.
+:capacitor-cordova-android-plugins:bundleLibRuntimeToJarDebug (Thread[Execution worker Thread 10,5,main]) started.
+Resolve mutations for :capacitor-app:processDebugJavaRes (Thread[Execution worker Thread 9,5,main]) started.
+
+> Task :capacitor-cordova-android-plugins:bundleLibRuntimeToJarDebug UP-TO-DATE
+Caching disabled for task ':capacitor-cordova-android-plugins:bundleLibRuntimeToJarDebug' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':capacitor-cordova-android-plugins:bundleLibRuntimeToJarDebug' as it is up-to-date.
+work action resolve classes.jar (project :capacitor-cordova-android-plugins) (Thread[Execution worker Thread 10,5,main]) started.
+Resolve mutations for :capacitor-cordova-android-plugins:processDebugJavaRes (Thread[Execution worker Thread 10,5,main]) started.
+:capacitor-app:processDebugJavaRes (Thread[Execution worker Thread 9,5,main]) started.
+:capacitor-cordova-android-plugins:processDebugJavaRes (Thread[Execution worker Thread 10,5,main]) started.
+
+> Task :capacitor-browser:processDebugJavaRes NO-SOURCE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\src\main\resources', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\src\debug\resources', not found
+Skipping task ':capacitor-browser:processDebugJavaRes' as it has no source files and no previous output files.
+work action resolve out (project :capacitor-browser) (Thread[Execution worker Thread 3,5,main]) started.
+Resolve mutations for :capacitor-browser:mergeDebugJniLibFolders (Thread[Execution worker Thread 3,5,main]) started.
+:capacitor-browser:mergeDebugJniLibFolders (Thread[included builds,5,main]) started.
+
+> Task :capacitor-mlkit-barcode-scanning:processDebugJavaRes NO-SOURCE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor-mlkit\barcode-scanning\android\src\main\resources', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor-mlkit\barcode-scanning\android\src\debug\resources', not found
+Skipping task ':capacitor-mlkit-barcode-scanning:processDebugJavaRes' as it has no source files and no previous output files.
+work action resolve out (project :capacitor-mlkit-barcode-scanning) (Thread[Execution worker Thread 14,5,main]) started.
+
+> Task :capacitor-app:processDebugJavaRes NO-SOURCE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\src\main\resources', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\src\debug\resources', not found
+Skipping task ':capacitor-app:processDebugJavaRes' as it has no source files and no previous output files.
+
+> Task :capacitor-cordova-android-plugins:processDebugJavaRes NO-SOURCE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\capacitor-cordova-android-plugins\src\main\resources', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\capacitor-cordova-android-plugins\src\debug\resources', not found
+Skipping task ':capacitor-cordova-android-plugins:processDebugJavaRes' as it has no source files and no previous output files.
+work action resolve out (project :capacitor-cordova-android-plugins) (Thread[Execution worker Thread 10,5,main]) started.
+Resolve mutations for :capacitor-mlkit-barcode-scanning:mergeDebugJniLibFolders (Thread[Execution worker Thread 14,5,main]) started.
+Resolve mutations for :capacitor-cordova-android-plugins:mergeDebugJniLibFolders (Thread[Execution worker Thread 10,5,main]) started.
+work action resolve out (project :capacitor-app) (Thread[Execution worker Thread 9,5,main]) started.
+:capacitor-cordova-android-plugins:mergeDebugJniLibFolders (Thread[Execution worker Thread 14,5,main]) started.
+Resolve mutations for :capacitor-app:mergeDebugJniLibFolders (Thread[Execution worker Thread 9,5,main]) started.
+:capacitor-mlkit-barcode-scanning:mergeDebugJniLibFolders (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :capacitor-browser:mergeDebugJniLibFolders UP-TO-DATE
+Caching disabled for task ':capacitor-browser:mergeDebugJniLibFolders' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':capacitor-browser:mergeDebugJniLibFolders' as it is up-to-date.
+:capacitor-app:mergeDebugJniLibFolders (Thread[Execution worker Thread 9,5,main]) started.
+Resolve mutations for :capacitor-browser:mergeDebugNativeLibs (Thread[included builds,5,main]) started.
+:capacitor-browser:mergeDebugNativeLibs (Thread[included builds,5,main]) started.
+
+> Task :capacitor-cordova-android-plugins:mergeDebugJniLibFolders UP-TO-DATE
+Caching disabled for task ':capacitor-cordova-android-plugins:mergeDebugJniLibFolders' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':capacitor-cordova-android-plugins:mergeDebugJniLibFolders' as it is up-to-date.
+Resolve mutations for :capacitor-cordova-android-plugins:mergeDebugNativeLibs (Thread[Execution worker Thread 14,5,main]) started.
+:capacitor-cordova-android-plugins:mergeDebugNativeLibs (Thread[Execution worker Thread 14,5,main]) started.
+
+> Task :capacitor-app:mergeDebugJniLibFolders UP-TO-DATE
+Caching disabled for task ':capacitor-app:mergeDebugJniLibFolders' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':capacitor-app:mergeDebugJniLibFolders' as it is up-to-date.
+Resolve mutations for :capacitor-app:mergeDebugNativeLibs (Thread[Execution worker Thread 9,5,main]) started.
+:capacitor-app:mergeDebugNativeLibs (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :capacitor-cordova-android-plugins:mergeDebugNativeLibs NO-SOURCE
+Skipping task ':capacitor-cordova-android-plugins:mergeDebugNativeLibs' as it has no source files and no previous output files.
+
+> Task :capacitor-browser:mergeDebugNativeLibs NO-SOURCE
+Skipping task ':capacitor-browser:mergeDebugNativeLibs' as it has no source files and no previous output files.
+
+> Task :capacitor-mlkit-barcode-scanning:mergeDebugJniLibFolders UP-TO-DATE
+Caching disabled for task ':capacitor-mlkit-barcode-scanning:mergeDebugJniLibFolders' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':capacitor-mlkit-barcode-scanning:mergeDebugJniLibFolders' as it is up-to-date.
+Resolve mutations for :capacitor-browser:copyDebugJniLibsProjectOnly (Thread[Execution worker Thread 14,5,main]) started.
+Resolve mutations for :capacitor-cordova-android-plugins:copyDebugJniLibsProjectOnly (Thread[included builds,5,main]) started.
+Resolve mutations for :capacitor-mlkit-barcode-scanning:mergeDebugNativeLibs (Thread[Execution worker Thread 2,5,main]) started.
+:capacitor-browser:copyDebugJniLibsProjectOnly (Thread[Execution worker Thread 14,5,main]) started.
+:capacitor-cordova-android-plugins:copyDebugJniLibsProjectOnly (Thread[included builds,5,main]) started.
+:capacitor-mlkit-barcode-scanning:mergeDebugNativeLibs (Thread[Execution worker Thread 11,5,main]) started.
+
+> Task :capacitor-app:mergeDebugNativeLibs NO-SOURCE
+Skipping task ':capacitor-app:mergeDebugNativeLibs' as it has no source files and no previous output files.
+Resolve mutations for :capacitor-app:copyDebugJniLibsProjectOnly (Thread[Execution worker Thread 3,5,main]) started.
+:capacitor-app:copyDebugJniLibsProjectOnly (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :capacitor-cordova-android-plugins:copyDebugJniLibsProjectOnly UP-TO-DATE
+Caching disabled for task ':capacitor-cordova-android-plugins:copyDebugJniLibsProjectOnly' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':capacitor-cordova-android-plugins:copyDebugJniLibsProjectOnly' as it is up-to-date.
+work action resolve jni (project :capacitor-cordova-android-plugins) (Thread[included builds,5,main]) started.
+Resolve mutations for :capacitor-cordova-android-plugins:checkDebugAarMetadata (Thread[included builds,5,main]) started.
+:capacitor-cordova-android-plugins:checkDebugAarMetadata (Thread[included builds,5,main]) started.
+
+> Task :capacitor-mlkit-barcode-scanning:mergeDebugNativeLibs NO-SOURCE
+Skipping task ':capacitor-mlkit-barcode-scanning:mergeDebugNativeLibs' as it has no source files and no previous output files.
+Resolve mutations for :capacitor-mlkit-barcode-scanning:copyDebugJniLibsProjectOnly (Thread[Execution worker Thread 11,5,main]) started.
+
+> Task :capacitor-browser:copyDebugJniLibsProjectOnly UP-TO-DATE
+Caching disabled for task ':capacitor-browser:copyDebugJniLibsProjectOnly' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':capacitor-browser:copyDebugJniLibsProjectOnly' as it is up-to-date.
+work action resolve jni (project :capacitor-browser) (Thread[Execution worker Thread 14,5,main]) started.
+Resolve mutations for :capacitor-browser:checkDebugAarMetadata (Thread[Execution worker Thread 14,5,main]) started.
+:capacitor-mlkit-barcode-scanning:copyDebugJniLibsProjectOnly (Thread[Execution worker Thread 11,5,main]) started.
+
+> Task :capacitor-app:copyDebugJniLibsProjectOnly UP-TO-DATE
+Caching disabled for task ':capacitor-app:copyDebugJniLibsProjectOnly' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':capacitor-app:copyDebugJniLibsProjectOnly' as it is up-to-date.
+work action resolve jni (project :capacitor-app) (Thread[Execution worker Thread 3,5,main]) started.
+:capacitor-browser:checkDebugAarMetadata (Thread[Execution worker Thread 14,5,main]) started.
+Resolve mutations for :capacitor-app:checkDebugAarMetadata (Thread[Execution worker Thread 3,5,main]) started.
+:capacitor-app:checkDebugAarMetadata (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :capacitor-mlkit-barcode-scanning:copyDebugJniLibsProjectOnly UP-TO-DATE
+Caching disabled for task ':capacitor-mlkit-barcode-scanning:copyDebugJniLibsProjectOnly' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':capacitor-mlkit-barcode-scanning:copyDebugJniLibsProjectOnly' as it is up-to-date.
+work action resolve jni (project :capacitor-mlkit-barcode-scanning) (Thread[Execution worker Thread 11,5,main]) started.
+Resolve mutations for :capacitor-mlkit-barcode-scanning:checkDebugAarMetadata (Thread[Execution worker Thread 4,5,main]) started.
+:capacitor-mlkit-barcode-scanning:checkDebugAarMetadata (Thread[Execution worker Thread 4,5,main]) started.
+work action Dependencies for project :capacitor-android {artifactType=android-classes-jar, dexing-component-attributes=ComponentSpecificParameters(minSdkVersion=23, debuggable=true, enableCoreLibraryDesugaring=false, enableGlobalSynthetics=true, enableApiModeling=false, dependenciesClassesAreInstrumented=false, asmTransformComponent=null, useJacocoTransformInstrumentation=false, enableDesugaring=true, needsClasspath=true, useFullClasspath=false, componentIfUsingFullClasspath=null)} (Thread[Execution worker,5,main]) started.
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\app\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor-mlkit\barcode-scanning\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\capacitor-cordova-android-plugins\src\main\libs', not found
+work action org.gradle.api.internal.artifacts.transform.DefaultTransformUpstreamDependenciesResolver$FinalizeTransformDependenciesFromSelectedArtifacts$CalculateFinalDependencies@1f2b715c (Thread[Execution worker Thread 9,5,main]) started.
+work action Dependencies for project :capacitor-cordova-android-plugins {artifactType=android-classes-jar, dexing-component-attributes=ComponentSpecificParameters(minSdkVersion=23, debuggable=true, enableCoreLibraryDesugaring=false, enableGlobalSynthetics=true, enableApiModeling=false, dependenciesClassesAreInstrumented=false, asmTransformComponent=null, useJacocoTransformInstrumentation=false, enableDesugaring=true, needsClasspath=true, useFullClasspath=false, componentIfUsingFullClasspath=null)} (Thread[Execution worker Thread 9,5,main]) started.
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\app\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor-mlkit\barcode-scanning\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\capacitor-cordova-android-plugins\src\main\libs', not found
+work action Parameters of DexingOutputSplitTransform (Thread[Execution worker Thread 10,5,main]) started.
+Resolve mutations for :app:preBuild (Thread[Execution worker Thread 10,5,main]) started.
+:app:preBuild (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :app:preBuild UP-TO-DATE
+Skipping task ':app:preBuild' as it has no actions.
+Resolve mutations for :app:preDebugBuild (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :capacitor-app:checkDebugAarMetadata UP-TO-DATE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+Caching disabled for task ':capacitor-app:checkDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':capacitor-app:checkDebugAarMetadata' as it is up-to-date.
+
+> Task :capacitor-browser:checkDebugAarMetadata UP-TO-DATE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+Caching disabled for task ':capacitor-browser:checkDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':capacitor-browser:checkDebugAarMetadata' as it is up-to-date.
+Resolve mutations for :capacitor-app:stripDebugDebugSymbols (Thread[Execution worker Thread 3,5,main]) started.
+Resolve mutations for :capacitor-browser:stripDebugDebugSymbols (Thread[Execution worker Thread 8,5,main]) started.
+:app:preDebugBuild (Thread[Execution worker Thread 14,5,main]) started.
+:capacitor-app:stripDebugDebugSymbols (Thread[Execution worker Thread 3,5,main]) started.
+:capacitor-browser:stripDebugDebugSymbols (Thread[Execution worker Thread 8,5,main]) started.
+
+> Task :capacitor-cordova-android-plugins:checkDebugAarMetadata UP-TO-DATE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\capacitor-cordova-android-plugins\src\main\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\capacitor-cordova-android-plugins\src\main\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\capacitor-cordova-android-plugins\src\main\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\capacitor-cordova-android-plugins\src\main\libs', not found
+Caching disabled for task ':capacitor-cordova-android-plugins:checkDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':capacitor-cordova-android-plugins:checkDebugAarMetadata' as it is up-to-date.
+
+> Task :app:preDebugBuild UP-TO-DATE
+Skipping task ':app:preDebugBuild' as it has no actions.
+Resolve mutations for :app:mergeDebugNativeDebugMetadata (Thread[included builds,5,main]) started.
+Resolve mutations for :capacitor-cordova-android-plugins:stripDebugDebugSymbols (Thread[Execution worker Thread 14,5,main]) started.
+:app:mergeDebugNativeDebugMetadata (Thread[included builds,5,main]) started.
+:capacitor-cordova-android-plugins:stripDebugDebugSymbols (Thread[Execution worker Thread 14,5,main]) started.
+
+> Task :capacitor-app:stripDebugDebugSymbols NO-SOURCE
+Skipping task ':capacitor-app:stripDebugDebugSymbols' as it has no source files and no previous output files.
+Resolve mutations for :capacitor-app:copyDebugJniLibsProjectAndLocalJars (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :capacitor-browser:stripDebugDebugSymbols NO-SOURCE
+Skipping task ':capacitor-browser:stripDebugDebugSymbols' as it has no source files and no previous output files.
+Resolve mutations for :capacitor-browser:copyDebugJniLibsProjectAndLocalJars (Thread[Execution worker Thread 8,5,main]) started.
+
+> Task :capacitor-cordova-android-plugins:stripDebugDebugSymbols NO-SOURCE
+Skipping task ':capacitor-cordova-android-plugins:stripDebugDebugSymbols' as it has no source files and no previous output files.
+:capacitor-app:copyDebugJniLibsProjectAndLocalJars (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+Skipping task ':app:mergeDebugNativeDebugMetadata' as it has no source files and no previous output files.
+Resolve mutations for :capacitor-cordova-android-plugins:copyDebugJniLibsProjectAndLocalJars (Thread[Execution worker Thread 14,5,main]) started.
+Resolve mutations for :app:javaPreCompileDebug (Thread[included builds,5,main]) started.
+:capacitor-browser:copyDebugJniLibsProjectAndLocalJars (Thread[Execution worker Thread 8,5,main]) started.
+:capacitor-cordova-android-plugins:copyDebugJniLibsProjectAndLocalJars (Thread[Execution worker Thread 12,5,main]) started.
+:app:javaPreCompileDebug (Thread[Execution worker Thread 9,5,main]) started.
+DexingWithClasspathTransform (Thread[included builds,5,main]) started.
+
+> Task :capacitor-mlkit-barcode-scanning:checkDebugAarMetadata UP-TO-DATE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor-mlkit\barcode-scanning\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor-mlkit\barcode-scanning\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor-mlkit\barcode-scanning\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor-mlkit\barcode-scanning\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+Caching disabled for task ':capacitor-mlkit-barcode-scanning:checkDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':capacitor-mlkit-barcode-scanning:checkDebugAarMetadata' as it is up-to-date.
+Resolve mutations for :capacitor-mlkit-barcode-scanning:stripDebugDebugSymbols (Thread[Execution worker Thread 4,5,main]) started.
+:capacitor-mlkit-barcode-scanning:stripDebugDebugSymbols (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :capacitor-cordova-android-plugins:copyDebugJniLibsProjectAndLocalJars UP-TO-DATE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\capacitor-cordova-android-plugins\src\main\libs', not found
+Caching disabled for task ':capacitor-cordova-android-plugins:copyDebugJniLibsProjectAndLocalJars' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':capacitor-cordova-android-plugins:copyDebugJniLibsProjectAndLocalJars' as it is up-to-date.
+
+> Task :capacitor-app:copyDebugJniLibsProjectAndLocalJars UP-TO-DATE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\libs', not found
+Caching disabled for task ':capacitor-app:copyDebugJniLibsProjectAndLocalJars' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':capacitor-app:copyDebugJniLibsProjectAndLocalJars' as it is up-to-date.
+
+> Task :capacitor-browser:copyDebugJniLibsProjectAndLocalJars UP-TO-DATE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\libs', not found
+Caching disabled for task ':capacitor-browser:copyDebugJniLibsProjectAndLocalJars' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':capacitor-browser:copyDebugJniLibsProjectAndLocalJars' as it is up-to-date.
+Resolve mutations for :capacitor-cordova-android-plugins:extractDebugAnnotations (Thread[Execution worker Thread 12,5,main]) started.
+Resolve mutations for :capacitor-browser:extractDeepLinksForAarDebug (Thread[Execution worker Thread 8,5,main]) started.
+
+> Task :app:javaPreCompileDebug UP-TO-DATE
+Caching disabled for task ':app:javaPreCompileDebug' because:
+  Build cache is disabled
+Skipping task ':app:javaPreCompileDebug' as it is up-to-date.
+Resolve mutations for :app:checkDebugAarMetadata (Thread[Execution worker Thread 9,5,main]) started.
+:capacitor-browser:extractDeepLinksForAarDebug (Thread[Execution worker Thread 8,5,main]) started.
+Resolve mutations for :capacitor-app:extractDeepLinksForAarDebug (Thread[Execution worker Thread 3,5,main]) started.
+:capacitor-cordova-android-plugins:extractDebugAnnotations (Thread[Execution worker Thread 12,5,main]) started.
+:capacitor-app:extractDeepLinksForAarDebug (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :capacitor-mlkit-barcode-scanning:stripDebugDebugSymbols NO-SOURCE
+Skipping task ':capacitor-mlkit-barcode-scanning:stripDebugDebugSymbols' as it has no source files and no previous output files.
+:app:checkDebugAarMetadata (Thread[Execution worker Thread 15,5,main]) started.
+Resolve mutations for :capacitor-mlkit-barcode-scanning:copyDebugJniLibsProjectAndLocalJars (Thread[Execution worker Thread 4,5,main]) started.
+:capacitor-mlkit-barcode-scanning:copyDebugJniLibsProjectAndLocalJars (Thread[Execution worker Thread 4,5,main]) started.
+
+> Transform classes.jar (project :capacitor-cordova-android-plugins) with DexingWithClasspathTransform
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\app\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor-mlkit\barcode-scanning\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\capacitor-cordova-android-plugins\src\main\libs', not found
+Caching disabled for DexingWithClasspathTransform: C:\Rahul\Rahul\backup\linkshield[pro]\android\capacitor-cordova-android-plugins\build\intermediates\runtime_library_classes_jar\debug\bundleLibRuntimeToJarDebug\classes.jar because:
+  Build cache is disabled
+Skipping DexingWithClasspathTransform: C:\Rahul\Rahul\backup\linkshield[pro]\android\capacitor-cordova-android-plugins\build\intermediates\runtime_library_classes_jar\debug\bundleLibRuntimeToJarDebug\classes.jar as it is up-to-date.
+
+> Task :capacitor-browser:extractDeepLinksForAarDebug UP-TO-DATE
+Caching disabled for task ':capacitor-browser:extractDeepLinksForAarDebug' because:
+  Build cache is disabled
+Skipping task ':capacitor-browser:extractDeepLinksForAarDebug' as it is up-to-date.
+DexingOutputSplitTransform (Thread[included builds,5,main]) started.
+Resolve mutations for :capacitor-browser:prepareDebugArtProfile (Thread[Execution worker Thread 8,5,main]) started.
+DexingOutputSplitTransform (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :capacitor-app:extractDeepLinksForAarDebug UP-TO-DATE
+Caching disabled for task ':capacitor-app:extractDeepLinksForAarDebug' because:
+  Build cache is disabled
+Skipping task ':capacitor-app:extractDeepLinksForAarDebug' as it is up-to-date.
+:capacitor-browser:prepareDebugArtProfile (Thread[Execution worker Thread 8,5,main]) started.
+Resolve mutations for :capacitor-app:prepareDebugArtProfile (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :capacitor-mlkit-barcode-scanning:copyDebugJniLibsProjectAndLocalJars UP-TO-DATE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor-mlkit\barcode-scanning\android\libs', not found
+Caching disabled for task ':capacitor-mlkit-barcode-scanning:copyDebugJniLibsProjectAndLocalJars' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':capacitor-mlkit-barcode-scanning:copyDebugJniLibsProjectAndLocalJars' as it is up-to-date.
+Resolve mutations for :capacitor-mlkit-barcode-scanning:extractDeepLinksForAarDebug (Thread[Execution worker Thread 4,5,main]) started.
+:capacitor-app:prepareDebugArtProfile (Thread[Execution worker Thread 3,5,main]) started.
+:capacitor-mlkit-barcode-scanning:extractDeepLinksForAarDebug (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :capacitor-app:prepareDebugArtProfile UP-TO-DATE
+Caching disabled for task ':capacitor-app:prepareDebugArtProfile' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':capacitor-app:prepareDebugArtProfile' as it is up-to-date.
+Resolve mutations for :capacitor-app:prepareLintJarForPublish (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :capacitor-browser:prepareDebugArtProfile UP-TO-DATE
+Caching disabled for task ':capacitor-browser:prepareDebugArtProfile' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':capacitor-browser:prepareDebugArtProfile' as it is up-to-date.
+Resolve mutations for :capacitor-browser:prepareLintJarForPublish (Thread[Execution worker Thread 8,5,main]) started.
+:capacitor-app:prepareLintJarForPublish (Thread[Execution worker Thread 3,5,main]) started.
+:capacitor-browser:prepareLintJarForPublish (Thread[Execution worker Thread 8,5,main]) started.
+
+> Task :capacitor-mlkit-barcode-scanning:extractDeepLinksForAarDebug UP-TO-DATE
+Caching disabled for task ':capacitor-mlkit-barcode-scanning:extractDeepLinksForAarDebug' because:
+  Build cache is disabled
+Skipping task ':capacitor-mlkit-barcode-scanning:extractDeepLinksForAarDebug' as it is up-to-date.
+Resolve mutations for :capacitor-mlkit-barcode-scanning:prepareDebugArtProfile (Thread[Execution worker Thread 4,5,main]) started.
+:capacitor-mlkit-barcode-scanning:prepareDebugArtProfile (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :capacitor-app:prepareLintJarForPublish UP-TO-DATE
+Caching disabled for task ':capacitor-app:prepareLintJarForPublish' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':capacitor-app:prepareLintJarForPublish' as it is up-to-date.
+Resolve mutations for :capacitor-app:mergeDebugJavaResource (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :capacitor-browser:prepareLintJarForPublish UP-TO-DATE
+Caching disabled for task ':capacitor-browser:prepareLintJarForPublish' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':capacitor-browser:prepareLintJarForPublish' as it is up-to-date.
+:capacitor-app:mergeDebugJavaResource (Thread[Execution worker Thread 7,5,main]) started.
+Resolve mutations for :capacitor-browser:mergeDebugJavaResource (Thread[Execution worker Thread 8,5,main]) started.
+:capacitor-browser:mergeDebugJavaResource (Thread[Execution worker Thread 8,5,main]) started.
+
+> Task :capacitor-android:compileDebugJavaWithJavac UP-TO-DATE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+Custom actions are attached to task ':capacitor-android:compileDebugJavaWithJavac'.
+Caching disabled for task ':capacitor-android:compileDebugJavaWithJavac' because:
+  Build cache is disabled
+Skipping task ':capacitor-android:compileDebugJavaWithJavac' as it is up-to-date.
+No compile result for :capacitor-android:compileDebugJavaWithJavac
+Resolve mutations for :capacitor-android:bundleLibCompileToJarDebug (Thread[Execution worker Thread 6,5,main]) started.
+:capacitor-android:bundleLibCompileToJarDebug (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :capacitor-mlkit-barcode-scanning:prepareDebugArtProfile UP-TO-DATE
+Caching disabled for task ':capacitor-mlkit-barcode-scanning:prepareDebugArtProfile' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':capacitor-mlkit-barcode-scanning:prepareDebugArtProfile' as it is up-to-date.
+Resolve mutations for :capacitor-mlkit-barcode-scanning:prepareLintJarForPublish (Thread[Execution worker Thread 4,5,main]) started.
+:capacitor-mlkit-barcode-scanning:prepareLintJarForPublish (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :capacitor-browser:mergeDebugJavaResource UP-TO-DATE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\libs', not found
+Caching disabled for task ':capacitor-browser:mergeDebugJavaResource' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':capacitor-browser:mergeDebugJavaResource' as it is up-to-date.
+
+> Task :capacitor-android:bundleLibCompileToJarDebug UP-TO-DATE
+Caching disabled for task ':capacitor-android:bundleLibCompileToJarDebug' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':capacitor-android:bundleLibCompileToJarDebug' as it is up-to-date.
+
+> Task :capacitor-app:mergeDebugJavaResource UP-TO-DATE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\libs', not found
+Caching disabled for task ':capacitor-app:mergeDebugJavaResource' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':capacitor-app:mergeDebugJavaResource' as it is up-to-date.
+work action resolve classes.jar (project :capacitor-android) (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\app\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor-mlkit\barcode-scanning\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\capacitor-cordova-android-plugins\src\main\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\app\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor-mlkit\barcode-scanning\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\capacitor-cordova-android-plugins\src\main\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\app\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor-mlkit\barcode-scanning\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\capacitor-cordova-android-plugins\src\main\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\app\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor-mlkit\barcode-scanning\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\capacitor-cordova-android-plugins\src\main\libs', not found
+Caching disabled for task ':app:checkDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:checkDebugAarMetadata' as it is up-to-date.
+Resolve mutations for :app:processDebugNavigationResources (Thread[Execution worker Thread 15,5,main]) started.
+Resolve mutations for :capacitor-app:compileDebugJavaWithJavac (Thread[Execution worker Thread 6,5,main]) started.
+Resolve mutations for :capacitor-browser:compileDebugJavaWithJavac (Thread[Execution worker Thread 14,5,main]) started.
+Resolve mutations for :capacitor-android:mergeDebugShaders (Thread[Execution worker Thread 8,5,main]) started.
+:app:processDebugNavigationResources (Thread[Execution worker Thread 15,5,main]) started.
+:capacitor-android:mergeDebugShaders (Thread[Execution worker Thread 8,5,main]) started.
+:capacitor-app:compileDebugJavaWithJavac (Thread[Execution worker Thread 6,5,main]) started.
+:capacitor-browser:compileDebugJavaWithJavac (Thread[Execution worker Thread 14,5,main]) started.
+
+> Task :capacitor-mlkit-barcode-scanning:prepareLintJarForPublish UP-TO-DATE
+Caching disabled for task ':capacitor-mlkit-barcode-scanning:prepareLintJarForPublish' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':capacitor-mlkit-barcode-scanning:prepareLintJarForPublish' as it is up-to-date.
+Resolve mutations for :capacitor-mlkit-barcode-scanning:compileDebugJavaWithJavac (Thread[Execution worker Thread 4,5,main]) started.
+:capacitor-mlkit-barcode-scanning:compileDebugJavaWithJavac (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :capacitor-android:mergeDebugShaders UP-TO-DATE
+Caching disabled for task ':capacitor-android:mergeDebugShaders' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':capacitor-android:mergeDebugShaders' as it is up-to-date.
+Resolve mutations for :capacitor-android:compileDebugShaders (Thread[Execution worker Thread 8,5,main]) started.
+:capacitor-android:compileDebugShaders (Thread[Execution worker Thread 8,5,main]) started.
+
+> Task :capacitor-android:compileDebugShaders NO-SOURCE
+Skipping task ':capacitor-android:compileDebugShaders' as it has no source files and no previous output files.
+Resolve mutations for :capacitor-android:generateDebugAssets (Thread[Execution worker Thread 8,5,main]) started.
+:capacitor-android:generateDebugAssets (Thread[Execution worker Thread 8,5,main]) started.
+
+> Task :capacitor-android:generateDebugAssets UP-TO-DATE
+Skipping task ':capacitor-android:generateDebugAssets' as it has no actions.
+Resolve mutations for :capacitor-android:mergeDebugAssets (Thread[Execution worker Thread 8,5,main]) started.
+:capacitor-android:mergeDebugAssets (Thread[Execution worker Thread 8,5,main]) started.
+
+> Task :app:processDebugNavigationResources UP-TO-DATE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\app\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor-mlkit\barcode-scanning\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\capacitor-cordova-android-plugins\src\main\libs', not found
+Caching disabled for task ':app:processDebugNavigationResources' because:
+  Build cache is disabled
+Skipping task ':app:processDebugNavigationResources' as it is up-to-date.
+Resolve mutations for :app:compileDebugNavigationResources (Thread[Execution worker Thread 15,5,main]) started.
+:app:compileDebugNavigationResources (Thread[Execution worker Thread 15,5,main]) started.
+
+> Task :capacitor-android:mergeDebugAssets UP-TO-DATE
+Caching disabled for task ':capacitor-android:mergeDebugAssets' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':capacitor-android:mergeDebugAssets' as it is up-to-date.
+work action resolve mergeDebugAssets (project :capacitor-android) (Thread[Execution worker Thread 8,5,main]) started.
+Resolve mutations for :capacitor-android:bundleLibRuntimeToJarDebug (Thread[Execution worker Thread 8,5,main]) started.
+
+> Task :app:compileDebugNavigationResources UP-TO-DATE
+Caching disabled for task ':app:compileDebugNavigationResources' because:
+  Build cache is disabled
+Skipping task ':app:compileDebugNavigationResources' as it is up-to-date.
+Resolve mutations for :app:generateDebugResValues (Thread[Execution worker Thread 15,5,main]) started.
+:app:generateDebugResValues (Thread[Execution worker Thread 15,5,main]) started.
+:capacitor-android:bundleLibRuntimeToJarDebug (Thread[Execution worker Thread 8,5,main]) started.
+
+> Task :app:generateDebugResValues UP-TO-DATE
+Caching disabled for task ':app:generateDebugResValues' because:
+  Build cache is disabled
+Skipping task ':app:generateDebugResValues' as it is up-to-date.
+
+> Task :capacitor-android:bundleLibRuntimeToJarDebug UP-TO-DATE
+Caching disabled for task ':capacitor-android:bundleLibRuntimeToJarDebug' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':capacitor-android:bundleLibRuntimeToJarDebug' as it is up-to-date.
+work action resolve classes.jar (project :capacitor-android) (Thread[Execution worker Thread 8,5,main]) started.
+Resolve mutations for :app:mapDebugSourceSetPaths (Thread[Execution worker Thread 15,5,main]) started.
+Resolve mutations for :capacitor-android:processDebugJavaRes (Thread[Execution worker Thread 8,5,main]) started.
+work action org.gradle.api.internal.artifacts.transform.DefaultTransformUpstreamDependenciesResolver$FinalizeTransformDependenciesFromSelectedArtifacts$CalculateFinalDependencies@604ebec4 (Thread[Execution worker Thread 15,5,main]) started.
+:capacitor-android:processDebugJavaRes (Thread[Execution worker Thread 8,5,main]) started.
+work action Dependencies for project :capacitor-mlkit-barcode-scanning {artifactType=android-classes-jar, dexing-component-attributes=ComponentSpecificParameters(minSdkVersion=23, debuggable=true, enableCoreLibraryDesugaring=false, enableGlobalSynthetics=true, enableApiModeling=false, dependenciesClassesAreInstrumented=false, asmTransformComponent=null, useJacocoTransformInstrumentation=false, enableDesugaring=true, needsClasspath=true, useFullClasspath=false, componentIfUsingFullClasspath=null)} (Thread[Execution worker Thread 15,5,main]) started.
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\app\libs', not found
+
+> Task :capacitor-android:processDebugJavaRes NO-SOURCE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\src\main\resources', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\src\debug\resources', not found
+Skipping task ':capacitor-android:processDebugJavaRes' as it has no source files and no previous output files.
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor-mlkit\barcode-scanning\android\libs', not found
+work action resolve out (project :capacitor-android) (Thread[Execution worker Thread 8,5,main]) started.
+Resolve mutations for :capacitor-android:mergeDebugJniLibFolders (Thread[Execution worker Thread 8,5,main]) started.
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\capacitor-cordova-android-plugins\src\main\libs', not found
+:capacitor-android:mergeDebugJniLibFolders (Thread[Execution worker Thread 8,5,main]) started.
+work action org.gradle.api.internal.artifacts.transform.DefaultTransformUpstreamDependenciesResolver$FinalizeTransformDependenciesFromSelectedArtifacts$CalculateFinalDependencies@5eb04d3b (Thread[Execution worker Thread 10,5,main]) started.
+work action Dependencies for project :capacitor-app {artifactType=android-classes-jar, dexing-component-attributes=ComponentSpecificParameters(minSdkVersion=23, debuggable=true, enableCoreLibraryDesugaring=false, enableGlobalSynthetics=true, enableApiModeling=false, dependenciesClassesAreInstrumented=false, asmTransformComponent=null, useJacocoTransformInstrumentation=false, enableDesugaring=true, needsClasspath=true, useFullClasspath=false, componentIfUsingFullClasspath=null)} (Thread[Execution worker Thread 7,5,main]) started.
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\app\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor-mlkit\barcode-scanning\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\libs', not found
+
+> Task :capacitor-android:mergeDebugJniLibFolders UP-TO-DATE
+Caching disabled for task ':capacitor-android:mergeDebugJniLibFolders' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':capacitor-android:mergeDebugJniLibFolders' as it is up-to-date.
+Resolve mutations for :capacitor-android:mergeDebugNativeLibs (Thread[Execution worker Thread 8,5,main]) started.
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\capacitor-cordova-android-plugins\src\main\libs', not found
+:capacitor-android:mergeDebugNativeLibs (Thread[Execution worker Thread 8,5,main]) started.
+work action org.gradle.api.internal.artifacts.transform.DefaultTransformUpstreamDependenciesResolver$FinalizeTransformDependenciesFromSelectedArtifacts$CalculateFinalDependencies@2037816d (Thread[Execution worker Thread 7,5,main]) started.
+work action Dependencies for project :capacitor-browser {artifactType=android-classes-jar, dexing-component-attributes=ComponentSpecificParameters(minSdkVersion=23, debuggable=true, enableCoreLibraryDesugaring=false, enableGlobalSynthetics=true, enableApiModeling=false, dependenciesClassesAreInstrumented=false, asmTransformComponent=null, useJacocoTransformInstrumentation=false, enableDesugaring=true, needsClasspath=true, useFullClasspath=false, componentIfUsingFullClasspath=null)} (Thread[Execution worker Thread 7,5,main]) started.
+
+> Task :capacitor-cordova-android-plugins:extractDebugAnnotations UP-TO-DATE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\capacitor-cordova-android-plugins\src\main\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\capacitor-cordova-android-plugins\src\main\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\capacitor-cordova-android-plugins\src\main\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\capacitor-cordova-android-plugins\src\main\libs', not found
+Caching disabled for task ':capacitor-cordova-android-plugins:extractDebugAnnotations' because:
+  Build cache is disabled
+Skipping task ':capacitor-cordova-android-plugins:extractDebugAnnotations' as it is up-to-date.
+
+> Task :capacitor-android:mergeDebugNativeLibs NO-SOURCE
+Skipping task ':capacitor-android:mergeDebugNativeLibs' as it has no source files and no previous output files.
+Resolve mutations for :capacitor-cordova-android-plugins:extractDeepLinksForAarDebug (Thread[Execution worker Thread 12,5,main]) started.
+Resolve mutations for :capacitor-android:copyDebugJniLibsProjectOnly (Thread[Execution worker Thread 8,5,main]) started.
+:capacitor-android:copyDebugJniLibsProjectOnly (Thread[Execution worker Thread 8,5,main]) started.
+:capacitor-cordova-android-plugins:extractDeepLinksForAarDebug (Thread[Execution worker Thread 12,5,main]) started.
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\app\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor-mlkit\barcode-scanning\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\capacitor-cordova-android-plugins\src\main\libs', not found
+:app:mapDebugSourceSetPaths (Thread[Execution worker Thread 7,5,main]) started.
+
+> Task :capacitor-android:copyDebugJniLibsProjectOnly UP-TO-DATE
+Caching disabled for task ':capacitor-android:copyDebugJniLibsProjectOnly' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':capacitor-android:copyDebugJniLibsProjectOnly' as it is up-to-date.
+work action resolve jni (project :capacitor-android) (Thread[Execution worker Thread 8,5,main]) started.
+Resolve mutations for :capacitor-android:checkDebugAarMetadata (Thread[Execution worker Thread 8,5,main]) started.
+:capacitor-android:checkDebugAarMetadata (Thread[Execution worker Thread 8,5,main]) started.
+
+> Task :capacitor-app:compileDebugJavaWithJavac UP-TO-DATE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\libs', not found
+Custom actions are attached to task ':capacitor-app:compileDebugJavaWithJavac'.
+Caching disabled for task ':capacitor-app:compileDebugJavaWithJavac' because:
+  Build cache is disabled
+Skipping task ':capacitor-app:compileDebugJavaWithJavac' as it is up-to-date.
+No compile result for :capacitor-app:compileDebugJavaWithJavac
+
+> Task :capacitor-cordova-android-plugins:extractDeepLinksForAarDebug UP-TO-DATE
+Caching disabled for task ':capacitor-cordova-android-plugins:extractDeepLinksForAarDebug' because:
+  Build cache is disabled
+Skipping task ':capacitor-cordova-android-plugins:extractDeepLinksForAarDebug' as it is up-to-date.
+Resolve mutations for :capacitor-cordova-android-plugins:mergeDebugGeneratedProguardFiles (Thread[Execution worker Thread 12,5,main]) started.
+Resolve mutations for :capacitor-app:bundleLibCompileToJarDebug (Thread[Execution worker Thread 6,5,main]) started.
+:capacitor-cordova-android-plugins:mergeDebugGeneratedProguardFiles (Thread[Execution worker Thread 12,5,main]) started.
+:capacitor-app:bundleLibCompileToJarDebug (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :capacitor-app:bundleLibCompileToJarDebug UP-TO-DATE
+Caching disabled for task ':capacitor-app:bundleLibCompileToJarDebug' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':capacitor-app:bundleLibCompileToJarDebug' as it is up-to-date.
+work action resolve classes.jar (project :capacitor-app) (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :capacitor-cordova-android-plugins:mergeDebugGeneratedProguardFiles UP-TO-DATE
+Caching disabled for task ':capacitor-cordova-android-plugins:mergeDebugGeneratedProguardFiles' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':capacitor-cordova-android-plugins:mergeDebugGeneratedProguardFiles' as it is up-to-date.
+Resolve mutations for :capacitor-cordova-android-plugins:mergeDebugConsumerProguardFiles (Thread[Execution worker Thread 12,5,main]) started.
+:capacitor-cordova-android-plugins:mergeDebugConsumerProguardFiles (Thread[Execution worker Thread 12,5,main]) started.
+Resolve mutations for :capacitor-app:bundleLibRuntimeToJarDebug (Thread[Execution worker Thread 6,5,main]) started.
+:capacitor-app:bundleLibRuntimeToJarDebug (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :capacitor-cordova-android-plugins:mergeDebugConsumerProguardFiles UP-TO-DATE
+Caching disabled for task ':capacitor-cordova-android-plugins:mergeDebugConsumerProguardFiles' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':capacitor-cordova-android-plugins:mergeDebugConsumerProguardFiles' as it is up-to-date.
+Resolve mutations for :capacitor-cordova-android-plugins:prepareDebugArtProfile (Thread[Execution worker Thread 12,5,main]) started.
+:capacitor-cordova-android-plugins:prepareDebugArtProfile (Thread[Execution worker Thread 12,5,main]) started.
+
+> Task :capacitor-app:bundleLibRuntimeToJarDebug UP-TO-DATE
+Caching disabled for task ':capacitor-app:bundleLibRuntimeToJarDebug' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':capacitor-app:bundleLibRuntimeToJarDebug' as it is up-to-date.
+work action resolve classes.jar (project :capacitor-app) (Thread[Execution worker Thread 6,5,main]) started.
+Resolve mutations for :capacitor-app:extractDebugAnnotations (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :capacitor-android:checkDebugAarMetadata UP-TO-DATE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+Caching disabled for task ':capacitor-android:checkDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':capacitor-android:checkDebugAarMetadata' as it is up-to-date.
+DexingWithClasspathTransform (Thread[Execution worker Thread 6,5,main]) started.
+:capacitor-app:extractDebugAnnotations (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :capacitor-mlkit-barcode-scanning:compileDebugJavaWithJavac UP-TO-DATE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor-mlkit\barcode-scanning\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor-mlkit\barcode-scanning\android\libs', not found
+Custom actions are attached to task ':capacitor-mlkit-barcode-scanning:compileDebugJavaWithJavac'.
+Caching disabled for task ':capacitor-mlkit-barcode-scanning:compileDebugJavaWithJavac' because:
+  Build cache is disabled
+Skipping task ':capacitor-mlkit-barcode-scanning:compileDebugJavaWithJavac' as it is up-to-date.
+No compile result for :capacitor-mlkit-barcode-scanning:compileDebugJavaWithJavac
+Resolve mutations for :capacitor-mlkit-barcode-scanning:bundleLibCompileToJarDebug (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\app\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor-mlkit\barcode-scanning\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\capacitor-cordova-android-plugins\src\main\libs', not found
+Caching disabled for task ':app:mapDebugSourceSetPaths' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:mapDebugSourceSetPaths' as it is up-to-date.
+Resolve mutations for :capacitor-android:stripDebugDebugSymbols (Thread[Execution worker Thread 8,5,main]) started.
+Resolve mutations for :app:generateDebugResources (Thread[Execution worker Thread 7,5,main]) started.
+:app:generateDebugResources (Thread[Execution worker Thread 7,5,main]) started.
+
+> Task :capacitor-cordova-android-plugins:prepareDebugArtProfile UP-TO-DATE
+Caching disabled for task ':capacitor-cordova-android-plugins:prepareDebugArtProfile' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':capacitor-cordova-android-plugins:prepareDebugArtProfile' as it is up-to-date.
+Resolve mutations for :capacitor-cordova-android-plugins:prepareLintJarForPublish (Thread[Execution worker Thread 12,5,main]) started.
+:capacitor-mlkit-barcode-scanning:bundleLibCompileToJarDebug (Thread[Execution worker Thread 4,5,main]) started.
+:capacitor-android:stripDebugDebugSymbols (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :capacitor-browser:compileDebugJavaWithJavac UP-TO-DATE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\libs', not found
+Custom actions are attached to task ':capacitor-browser:compileDebugJavaWithJavac'.
+Caching disabled for task ':capacitor-browser:compileDebugJavaWithJavac' because:
+  Build cache is disabled
+Skipping task ':capacitor-browser:compileDebugJavaWithJavac' as it is up-to-date.
+No compile result for :capacitor-browser:compileDebugJavaWithJavac
+
+> Task :capacitor-android:stripDebugDebugSymbols NO-SOURCE
+Skipping task ':capacitor-android:stripDebugDebugSymbols' as it has no source files and no previous output files.
+:capacitor-cordova-android-plugins:prepareLintJarForPublish (Thread[Execution worker Thread 12,5,main]) started.
+Resolve mutations for :capacitor-browser:bundleLibCompileToJarDebug (Thread[Execution worker Thread 14,5,main]) started.
+
+> Task :capacitor-mlkit-barcode-scanning:bundleLibCompileToJarDebug UP-TO-DATE
+Caching disabled for task ':capacitor-mlkit-barcode-scanning:bundleLibCompileToJarDebug' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':capacitor-mlkit-barcode-scanning:bundleLibCompileToJarDebug' as it is up-to-date.
+
+> Task :app:generateDebugResources UP-TO-DATE
+Caching disabled for task ':app:generateDebugResources' because:
+  Build cache is disabled
+Skipping task ':app:generateDebugResources' as it is up-to-date.
+:capacitor-browser:bundleLibCompileToJarDebug (Thread[Execution worker Thread 14,5,main]) started.
+Resolve mutations for :app:mergeDebugResources (Thread[Execution worker Thread 7,5,main]) started.
+Resolve mutations for :capacitor-android:copyDebugJniLibsProjectAndLocalJars (Thread[Execution worker Thread 5,5,main]) started.
+work action resolve classes.jar (project :capacitor-mlkit-barcode-scanning) (Thread[Execution worker Thread 4,5,main]) started.
+:capacitor-android:copyDebugJniLibsProjectAndLocalJars (Thread[Execution worker Thread 5,5,main]) started.
+Resolve mutations for :capacitor-mlkit-barcode-scanning:bundleLibRuntimeToJarDebug (Thread[Execution worker Thread 4,5,main]) started.
+:app:mergeDebugResources (Thread[Execution worker Thread 7,5,main]) started.
+
+> Task :capacitor-cordova-android-plugins:prepareLintJarForPublish UP-TO-DATE
+Caching disabled for task ':capacitor-cordova-android-plugins:prepareLintJarForPublish' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':capacitor-cordova-android-plugins:prepareLintJarForPublish' as it is up-to-date.
+
+> Task :capacitor-browser:bundleLibCompileToJarDebug UP-TO-DATE
+Caching disabled for task ':capacitor-browser:bundleLibCompileToJarDebug' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':capacitor-browser:bundleLibCompileToJarDebug' as it is up-to-date.
+Resolve mutations for :capacitor-cordova-android-plugins:mergeDebugJavaResource (Thread[Execution worker Thread 12,5,main]) started.
+:capacitor-mlkit-barcode-scanning:bundleLibRuntimeToJarDebug (Thread[Execution worker Thread 4,5,main]) started.
+:capacitor-cordova-android-plugins:mergeDebugJavaResource (Thread[Execution worker Thread 12,5,main]) started.
+
+> Task :capacitor-android:copyDebugJniLibsProjectAndLocalJars UP-TO-DATE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+Caching disabled for task ':capacitor-android:copyDebugJniLibsProjectAndLocalJars' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':capacitor-android:copyDebugJniLibsProjectAndLocalJars' as it is up-to-date.
+Resolve mutations for :capacitor-android:extractDebugAnnotations (Thread[Execution worker Thread 5,5,main]) started.
+:capacitor-android:extractDebugAnnotations (Thread[Execution worker Thread 5,5,main]) started.
+work action resolve classes.jar (project :capacitor-browser) (Thread[Execution worker Thread 14,5,main]) started.
+
+> Task :capacitor-mlkit-barcode-scanning:bundleLibRuntimeToJarDebug UP-TO-DATE
+Caching disabled for task ':capacitor-mlkit-barcode-scanning:bundleLibRuntimeToJarDebug' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':capacitor-mlkit-barcode-scanning:bundleLibRuntimeToJarDebug' as it is up-to-date.
+Resolve mutations for :capacitor-browser:bundleLibRuntimeToJarDebug (Thread[Execution worker Thread 14,5,main]) started.
+
+> Task :capacitor-cordova-android-plugins:mergeDebugJavaResource UP-TO-DATE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\capacitor-cordova-android-plugins\src\main\libs', not found
+Caching disabled for task ':capacitor-cordova-android-plugins:mergeDebugJavaResource' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':capacitor-cordova-android-plugins:mergeDebugJavaResource' as it is up-to-date.
+Resolve mutations for :capacitor-cordova-android-plugins:syncDebugLibJars (Thread[Execution worker Thread 12,5,main]) started.
+work action resolve classes.jar (project :capacitor-mlkit-barcode-scanning) (Thread[Execution worker Thread 4,5,main]) started.
+:capacitor-browser:bundleLibRuntimeToJarDebug (Thread[Execution worker Thread 14,5,main]) started.
+:capacitor-cordova-android-plugins:syncDebugLibJars (Thread[Execution worker Thread 12,5,main]) started.
+Resolve mutations for :capacitor-mlkit-barcode-scanning:extractDebugAnnotations (Thread[Execution worker Thread 4,5,main]) started.
+:capacitor-mlkit-barcode-scanning:extractDebugAnnotations (Thread[Execution worker Thread 4,5,main]) started.
+
+> Transform classes.jar (project :capacitor-app) with DexingWithClasspathTransform
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\app\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor-mlkit\barcode-scanning\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\capacitor-cordova-android-plugins\src\main\libs', not found
+Caching disabled for DexingWithClasspathTransform: C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\build\intermediates\runtime_library_classes_jar\debug\bundleLibRuntimeToJarDebug\classes.jar because:
+  Build cache is disabled
+Skipping DexingWithClasspathTransform: C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\build\intermediates\runtime_library_classes_jar\debug\bundleLibRuntimeToJarDebug\classes.jar as it is up-to-date.
+DexingOutputSplitTransform (Thread[Execution worker Thread 9,5,main]) started.
+
+> Task :capacitor-browser:bundleLibRuntimeToJarDebug UP-TO-DATE
+Caching disabled for task ':capacitor-browser:bundleLibRuntimeToJarDebug' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':capacitor-browser:bundleLibRuntimeToJarDebug' as it is up-to-date.
+DexingOutputSplitTransform (Thread[Execution worker Thread 6,5,main]) started.
+work action resolve classes.jar (project :capacitor-browser) (Thread[Execution worker Thread 14,5,main]) started.
+DexingWithClasspathTransform (Thread[Execution worker Thread 14,5,main]) started.
+Resolve mutations for :capacitor-browser:extractDebugAnnotations (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :app:mergeDebugResources UP-TO-DATE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\app\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor-mlkit\barcode-scanning\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\capacitor-cordova-android-plugins\src\main\libs', not found
+Caching disabled for task ':app:mergeDebugResources' because:
+  Build cache is disabled
+Skipping task ':app:mergeDebugResources' as it is up-to-date.
+Resolve mutations for :app:packageDebugResources (Thread[Execution worker Thread 7,5,main]) started.
+
+> Task :capacitor-cordova-android-plugins:syncDebugLibJars UP-TO-DATE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\capacitor-cordova-android-plugins\src\main\libs', not found
+Caching disabled for task ':capacitor-cordova-android-plugins:syncDebugLibJars' because:
+  Build cache is disabled
+Skipping task ':capacitor-cordova-android-plugins:syncDebugLibJars' as it is up-to-date.
+:capacitor-browser:extractDebugAnnotations (Thread[Execution worker Thread 6,5,main]) started.
+Resolve mutations for :capacitor-cordova-android-plugins:bundleDebugAar (Thread[Execution worker Thread 12,5,main]) started.
+:app:packageDebugResources (Thread[Execution worker Thread 7,5,main]) started.
+:capacitor-cordova-android-plugins:bundleDebugAar (Thread[Execution worker Thread 12,5,main]) started.
+
+> Task :capacitor-app:extractDebugAnnotations UP-TO-DATE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\libs', not found
+Caching disabled for task ':capacitor-app:extractDebugAnnotations' because:
+  Build cache is disabled
+Skipping task ':capacitor-app:extractDebugAnnotations' as it is up-to-date.
+Resolve mutations for :capacitor-app:mergeDebugGeneratedProguardFiles (Thread[Execution worker Thread 3,5,main]) started.
+:capacitor-app:mergeDebugGeneratedProguardFiles (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :app:packageDebugResources UP-TO-DATE
+Caching disabled for task ':app:packageDebugResources' because:
+  Build cache is disabled
+Skipping task ':app:packageDebugResources' as it is up-to-date.
+
+> Transform classes.jar (project :capacitor-browser) with DexingWithClasspathTransform
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\app\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor-mlkit\barcode-scanning\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\capacitor-cordova-android-plugins\src\main\libs', not found
+Caching disabled for DexingWithClasspathTransform: C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\build\intermediates\runtime_library_classes_jar\debug\bundleLibRuntimeToJarDebug\classes.jar because:
+  Build cache is disabled
+Skipping DexingWithClasspathTransform: C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\build\intermediates\runtime_library_classes_jar\debug\bundleLibRuntimeToJarDebug\classes.jar as it is up-to-date.
+
+> Task :capacitor-cordova-android-plugins:bundleDebugAar UP-TO-DATE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\capacitor-cordova-android-plugins\src\main\libs', not found
+Caching disabled for task ':capacitor-cordova-android-plugins:bundleDebugAar' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':capacitor-cordova-android-plugins:bundleDebugAar' as it is up-to-date.
+Resolve mutations for :capacitor-cordova-android-plugins:assembleDebug (Thread[Execution worker Thread 12,5,main]) started.
+Resolve mutations for :app:parseDebugLocalResources (Thread[Execution worker Thread 7,5,main]) started.
+
+> Task :capacitor-app:mergeDebugGeneratedProguardFiles UP-TO-DATE
+Caching disabled for task ':capacitor-app:mergeDebugGeneratedProguardFiles' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':capacitor-app:mergeDebugGeneratedProguardFiles' as it is up-to-date.
+DexingOutputSplitTransform (Thread[Execution worker Thread 14,5,main]) started.
+DexingOutputSplitTransform (Thread[Execution worker Thread 13,5,main]) started.
+Resolve mutations for :capacitor-app:mergeDebugConsumerProguardFiles (Thread[Execution worker Thread 3,5,main]) started.
+:app:parseDebugLocalResources (Thread[Execution worker Thread 7,5,main]) started.
+:capacitor-cordova-android-plugins:assembleDebug (Thread[Execution worker Thread 12,5,main]) started.
+:capacitor-app:mergeDebugConsumerProguardFiles (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :capacitor-cordova-android-plugins:assembleDebug UP-TO-DATE
+Skipping task ':capacitor-cordova-android-plugins:assembleDebug' as it has no actions.
+
+> Task :capacitor-browser:extractDebugAnnotations UP-TO-DATE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\libs', not found
+Caching disabled for task ':capacitor-browser:extractDebugAnnotations' because:
+  Build cache is disabled
+Skipping task ':capacitor-browser:extractDebugAnnotations' as it is up-to-date.
+Resolve mutations for :capacitor-browser:mergeDebugGeneratedProguardFiles (Thread[Execution worker Thread 6,5,main]) started.
+:capacitor-browser:mergeDebugGeneratedProguardFiles (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :capacitor-app:mergeDebugConsumerProguardFiles UP-TO-DATE
+Caching disabled for task ':capacitor-app:mergeDebugConsumerProguardFiles' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':capacitor-app:mergeDebugConsumerProguardFiles' as it is up-to-date.
+Resolve mutations for :capacitor-app:syncDebugLibJars (Thread[Execution worker Thread 3,5,main]) started.
+:capacitor-app:syncDebugLibJars (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :app:parseDebugLocalResources UP-TO-DATE
+Caching disabled for task ':app:parseDebugLocalResources' because:
+  Build cache is disabled
+Skipping task ':app:parseDebugLocalResources' as it is up-to-date.
+
+> Task :capacitor-app:syncDebugLibJars UP-TO-DATE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\libs', not found
+Caching disabled for task ':capacitor-app:syncDebugLibJars' because:
+  Build cache is disabled
+Skipping task ':capacitor-app:syncDebugLibJars' as it is up-to-date.
+
+> Task :capacitor-android:extractDebugAnnotations UP-TO-DATE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+Caching disabled for task ':capacitor-android:extractDebugAnnotations' because:
+  Build cache is disabled
+Skipping task ':capacitor-android:extractDebugAnnotations' as it is up-to-date.
+Resolve mutations for :app:createDebugCompatibleScreenManifests (Thread[Execution worker Thread 7,5,main]) started.
+
+> Task :capacitor-browser:mergeDebugGeneratedProguardFiles UP-TO-DATE
+Caching disabled for task ':capacitor-browser:mergeDebugGeneratedProguardFiles' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':capacitor-browser:mergeDebugGeneratedProguardFiles' as it is up-to-date.
+Resolve mutations for :capacitor-android:extractDeepLinksForAarDebug (Thread[Execution worker Thread 5,5,main]) started.
+:app:createDebugCompatibleScreenManifests (Thread[Execution worker Thread 7,5,main]) started.
+:capacitor-android:extractDeepLinksForAarDebug (Thread[Execution worker Thread 5,5,main]) started.
+Resolve mutations for :capacitor-browser:mergeDebugConsumerProguardFiles (Thread[Execution worker Thread 6,5,main]) started.
+:capacitor-browser:mergeDebugConsumerProguardFiles (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+Caching disabled for task ':app:createDebugCompatibleScreenManifests' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:createDebugCompatibleScreenManifests' as it is up-to-date.
+Resolve mutations for :app:extractDeepLinksDebug (Thread[Execution worker Thread 7,5,main]) started.
+Resolve mutations for :capacitor-app:bundleDebugAar (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :capacitor-android:extractDeepLinksForAarDebug UP-TO-DATE
+Caching disabled for task ':capacitor-android:extractDeepLinksForAarDebug' because:
+  Build cache is disabled
+Skipping task ':capacitor-android:extractDeepLinksForAarDebug' as it is up-to-date.
+
+> Task :capacitor-browser:mergeDebugConsumerProguardFiles UP-TO-DATE
+Caching disabled for task ':capacitor-browser:mergeDebugConsumerProguardFiles' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':capacitor-browser:mergeDebugConsumerProguardFiles' as it is up-to-date.
+Resolve mutations for :capacitor-browser:syncDebugLibJars (Thread[Execution worker Thread 6,5,main]) started.
+:app:extractDeepLinksDebug (Thread[included builds,5,main]) started.
+:capacitor-browser:syncDebugLibJars (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+Caching disabled for task ':app:extractDeepLinksDebug' because:
+  Build cache is disabled
+Skipping task ':app:extractDeepLinksDebug' as it is up-to-date.
+:capacitor-app:bundleDebugAar (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :capacitor-browser:syncDebugLibJars UP-TO-DATE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\libs', not found
+Caching disabled for task ':capacitor-browser:syncDebugLibJars' because:
+  Build cache is disabled
+Skipping task ':capacitor-browser:syncDebugLibJars' as it is up-to-date.
+Resolve mutations for :capacitor-browser:bundleDebugAar (Thread[Execution worker Thread 6,5,main]) started.
+Resolve mutations for :capacitor-android:mergeDebugGeneratedProguardFiles (Thread[Execution worker Thread 5,5,main]) started.
+:capacitor-android:mergeDebugGeneratedProguardFiles (Thread[Execution worker Thread 5,5,main]) started.
+:capacitor-browser:bundleDebugAar (Thread[Execution worker Thread 6,5,main]) started.
+Resolve mutations for :app:processDebugMainManifest (Thread[Execution worker Thread 7,5,main]) started.
+
+> Task :capacitor-app:bundleDebugAar UP-TO-DATE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\libs', not found
+Caching disabled for task ':capacitor-app:bundleDebugAar' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':capacitor-app:bundleDebugAar' as it is up-to-date.
+
+> Task :capacitor-android:mergeDebugGeneratedProguardFiles UP-TO-DATE
+Caching disabled for task ':capacitor-android:mergeDebugGeneratedProguardFiles' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':capacitor-android:mergeDebugGeneratedProguardFiles' as it is up-to-date.
+
+> Task :capacitor-mlkit-barcode-scanning:extractDebugAnnotations UP-TO-DATE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor-mlkit\barcode-scanning\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor-mlkit\barcode-scanning\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor-mlkit\barcode-scanning\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor-mlkit\barcode-scanning\android\libs', not found
+Caching disabled for task ':capacitor-mlkit-barcode-scanning:extractDebugAnnotations' because:
+  Build cache is disabled
+Skipping task ':capacitor-mlkit-barcode-scanning:extractDebugAnnotations' as it is up-to-date.
+Resolve mutations for :capacitor-mlkit-barcode-scanning:mergeDebugGeneratedProguardFiles (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :capacitor-browser:bundleDebugAar UP-TO-DATE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\libs', not found
+Caching disabled for task ':capacitor-browser:bundleDebugAar' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':capacitor-browser:bundleDebugAar' as it is up-to-date.
+Resolve mutations for :capacitor-app:assembleDebug (Thread[Execution worker Thread 3,5,main]) started.
+:capacitor-mlkit-barcode-scanning:mergeDebugGeneratedProguardFiles (Thread[Execution worker Thread 4,5,main]) started.
+:capacitor-app:assembleDebug (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :capacitor-app:assembleDebug UP-TO-DATE
+Skipping task ':capacitor-app:assembleDebug' as it has no actions.
+Resolve mutations for :capacitor-android:mergeDebugConsumerProguardFiles (Thread[Execution worker Thread 5,5,main]) started.
+:app:processDebugMainManifest (Thread[Execution worker Thread 7,5,main]) started.
+:capacitor-android:mergeDebugConsumerProguardFiles (Thread[Execution worker Thread 5,5,main]) started.
+Resolve mutations for :capacitor-browser:assembleDebug (Thread[Execution worker Thread 6,5,main]) started.
+:capacitor-browser:assembleDebug (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :capacitor-browser:assembleDebug UP-TO-DATE
+Skipping task ':capacitor-browser:assembleDebug' as it has no actions.
+
+> Task :capacitor-mlkit-barcode-scanning:mergeDebugGeneratedProguardFiles UP-TO-DATE
+Caching disabled for task ':capacitor-mlkit-barcode-scanning:mergeDebugGeneratedProguardFiles' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':capacitor-mlkit-barcode-scanning:mergeDebugGeneratedProguardFiles' as it is up-to-date.
+
+> Task :capacitor-android:mergeDebugConsumerProguardFiles UP-TO-DATE
+Caching disabled for task ':capacitor-android:mergeDebugConsumerProguardFiles' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':capacitor-android:mergeDebugConsumerProguardFiles' as it is up-to-date.
+Resolve mutations for :capacitor-mlkit-barcode-scanning:mergeDebugConsumerProguardFiles (Thread[Execution worker Thread 4,5,main]) started.
+Resolve mutations for :capacitor-android:prepareDebugArtProfile (Thread[Execution worker Thread 5,5,main]) started.
+:capacitor-mlkit-barcode-scanning:mergeDebugConsumerProguardFiles (Thread[Execution worker Thread 4,5,main]) started.
+:capacitor-android:prepareDebugArtProfile (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :capacitor-mlkit-barcode-scanning:mergeDebugConsumerProguardFiles UP-TO-DATE
+Caching disabled for task ':capacitor-mlkit-barcode-scanning:mergeDebugConsumerProguardFiles' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':capacitor-mlkit-barcode-scanning:mergeDebugConsumerProguardFiles' as it is up-to-date.
+Resolve mutations for :capacitor-mlkit-barcode-scanning:mergeDebugJavaResource (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :capacitor-android:prepareDebugArtProfile UP-TO-DATE
+Caching disabled for task ':capacitor-android:prepareDebugArtProfile' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':capacitor-android:prepareDebugArtProfile' as it is up-to-date.
+:capacitor-mlkit-barcode-scanning:mergeDebugJavaResource (Thread[Execution worker Thread 4,5,main]) started.
+Resolve mutations for :capacitor-android:prepareLintJarForPublish (Thread[Execution worker Thread 5,5,main]) started.
+:capacitor-android:prepareLintJarForPublish (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :capacitor-android:prepareLintJarForPublish UP-TO-DATE
+Caching disabled for task ':capacitor-android:prepareLintJarForPublish' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':capacitor-android:prepareLintJarForPublish' as it is up-to-date.
+Resolve mutations for :capacitor-android:mergeDebugJavaResource (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :capacitor-mlkit-barcode-scanning:mergeDebugJavaResource UP-TO-DATE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor-mlkit\barcode-scanning\android\libs', not found
+Caching disabled for task ':capacitor-mlkit-barcode-scanning:mergeDebugJavaResource' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':capacitor-mlkit-barcode-scanning:mergeDebugJavaResource' as it is up-to-date.
+:capacitor-android:mergeDebugJavaResource (Thread[Execution worker Thread 5,5,main]) started.
+Resolve mutations for :capacitor-mlkit-barcode-scanning:syncDebugLibJars (Thread[Execution worker Thread 4,5,main]) started.
+:capacitor-mlkit-barcode-scanning:syncDebugLibJars (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :capacitor-android:mergeDebugJavaResource UP-TO-DATE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+Caching disabled for task ':capacitor-android:mergeDebugJavaResource' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':capacitor-android:mergeDebugJavaResource' as it is up-to-date.
+
+> Task :capacitor-mlkit-barcode-scanning:syncDebugLibJars UP-TO-DATE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor-mlkit\barcode-scanning\android\libs', not found
+Caching disabled for task ':capacitor-mlkit-barcode-scanning:syncDebugLibJars' because:
+  Build cache is disabled
+Skipping task ':capacitor-mlkit-barcode-scanning:syncDebugLibJars' as it is up-to-date.
+Resolve mutations for :capacitor-android:syncDebugLibJars (Thread[Execution worker Thread 5,5,main]) started.
+Resolve mutations for :capacitor-mlkit-barcode-scanning:bundleDebugAar (Thread[Execution worker Thread 4,5,main]) started.
+:capacitor-android:syncDebugLibJars (Thread[Execution worker Thread 13,5,main]) started.
+:capacitor-mlkit-barcode-scanning:bundleDebugAar (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :capacitor-android:syncDebugLibJars UP-TO-DATE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+Caching disabled for task ':capacitor-android:syncDebugLibJars' because:
+  Build cache is disabled
+Skipping task ':capacitor-android:syncDebugLibJars' as it is up-to-date.
+Resolve mutations for :capacitor-android:bundleDebugAar (Thread[Execution worker Thread 13,5,main]) started.
+:capacitor-android:bundleDebugAar (Thread[Execution worker Thread 13,5,main]) started.
+
+> Task :capacitor-mlkit-barcode-scanning:bundleDebugAar UP-TO-DATE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor-mlkit\barcode-scanning\android\libs', not found
+Caching disabled for task ':capacitor-mlkit-barcode-scanning:bundleDebugAar' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':capacitor-mlkit-barcode-scanning:bundleDebugAar' as it is up-to-date.
+Resolve mutations for :capacitor-mlkit-barcode-scanning:assembleDebug (Thread[Execution worker Thread 4,5,main]) started.
+:capacitor-mlkit-barcode-scanning:assembleDebug (Thread[Execution worker Thread 4,5,main]) started.
+
+> Task :capacitor-mlkit-barcode-scanning:assembleDebug UP-TO-DATE
+Skipping task ':capacitor-mlkit-barcode-scanning:assembleDebug' as it has no actions.
+
+> Task :app:processDebugMainManifest UP-TO-DATE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\app\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor-mlkit\barcode-scanning\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\capacitor-cordova-android-plugins\src\main\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\app\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor-mlkit\barcode-scanning\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\capacitor-cordova-android-plugins\src\main\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\app\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor-mlkit\barcode-scanning\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\capacitor-cordova-android-plugins\src\main\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\app\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor-mlkit\barcode-scanning\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\capacitor-cordova-android-plugins\src\main\libs', not found
+Caching disabled for task ':app:processDebugMainManifest' because:
+  Build cache is disabled
+Skipping task ':app:processDebugMainManifest' as it is up-to-date.
+Resolve mutations for :app:processDebugManifest (Thread[Execution worker Thread 7,5,main]) started.
+:app:processDebugManifest (Thread[Execution worker Thread 7,5,main]) started.
+
+> Task :app:processDebugManifest UP-TO-DATE
+Caching disabled for task ':app:processDebugManifest' because:
+  Build cache is disabled
+Skipping task ':app:processDebugManifest' as it is up-to-date.
+Resolve mutations for :app:processDebugManifestForPackage (Thread[Execution worker Thread 7,5,main]) started.
+
+> Task :capacitor-android:bundleDebugAar UP-TO-DATE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+Caching disabled for task ':capacitor-android:bundleDebugAar' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':capacitor-android:bundleDebugAar' as it is up-to-date.
+Resolve mutations for :capacitor-android:assembleDebug (Thread[Execution worker Thread 13,5,main]) started.
+:app:processDebugManifestForPackage (Thread[Execution worker Thread 3,5,main]) started.
+:capacitor-android:assembleDebug (Thread[Execution worker Thread 13,5,main]) started.
+
+> Task :capacitor-android:assembleDebug UP-TO-DATE
+Skipping task ':capacitor-android:assembleDebug' as it has no actions.
+
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+Custom actions are attached to task ':app:processDebugManifestForPackage'.
+Caching disabled for task ':app:processDebugManifestForPackage' because:
+  Build cache is disabled
+Skipping task ':app:processDebugManifestForPackage' as it is up-to-date.
+Resolve mutations for :app:processDebugResources (Thread[Execution worker Thread 3,5,main]) started.
+:app:processDebugResources (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :app:processDebugResources UP-TO-DATE
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\app\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor-mlkit\barcode-scanning\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\capacitor-cordova-android-plugins\src\main\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\app\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor-mlkit\barcode-scanning\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\app\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\browser\android\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\node_modules\@capacitor\android\capacitor\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\capacitor-cordova-android-plugins\src\main\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\app\libs', not found
+Caching disabled for task ':app:processDebugResources' because:
+  Build cache is disabled
+Skipping task ':app:processDebugResources' as it is up-to-date.
+Resolve mutations for :app:compileDebugJavaWithJavac (Thread[Execution worker Thread 3,5,main]) started.
+:app:compileDebugJavaWithJavac (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :app:compileDebugJavaWithJavac FAILED
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\app\libs', not found
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\app\libs', not found
+Custom actions are attached to task ':app:compileDebugJavaWithJavac'.
+Caching disabled for task ':app:compileDebugJavaWithJavac' because:
+  Build cache is disabled
+Task ':app:compileDebugJavaWithJavac' is not up-to-date because:
+  Task has failed previously.
+The input changes require a full rebuild for incremental task ':app:compileDebugJavaWithJavac'.
+Compilation mode: in-process compilation
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\app\libs', not found
+Full recompilation is required because no incremental change information is available. This is usually caused by clean builds or changing compiler arguments.
+Compiling with toolchain 'C:\Program Files\Java\jdk-17'.
+file or directory 'C:\Rahul\Rahul\backup\linkshield[pro]\android\app\src\debug\java', not found
+Compiling with JDK Java compiler API.
+
+[Incubating] Problems report is available at: file:///C:/Rahul/Rahul/backup/linkshield%5Bpro%5D/android/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.13/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+161 actionable tasks: 1 executed, 160 up-to-date
+Watched directory hierarchies: [C:\Rahul\Rahul\backup\linkshield[pro]\android]
