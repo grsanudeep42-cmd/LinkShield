@@ -832,23 +832,27 @@ const App: React.FC = () => {
         try { return new URL(img?.src || '', analysisUrl).hostname.toLowerCase() !== hostname; } catch { return false; }
       });
 
+      // Raw SLD — no normalization. getDomainCandidates() emits leet-normalized variants
+      // (e.g. "google" from "g00gle"), which would incorrectly set hasExactBrandMatch = true
+      // and trigger the trust override (score → 0) for a typosquat.
+      // Guard: only trust the domain if the RAW second-level component matches a brand.
+      const rawSLD = hostname.replace(/^www\./, '').split('.').slice(-2, -1)[0] || '';
+      const hasExactBrandMatch = POPULAR_TARGET_BRANDS.includes(rawSLD);
+
       const domainCandidates = getDomainCandidates(hostname);
       let bestSimilarityScore = 0;
-      let hasExactBrandMatch = false;
-      for (const brand of POPULAR_TARGET_BRANDS) {
-        for (const candidate of domainCandidates) {
-          if (candidate === brand) {
-            hasExactBrandMatch = true;
-            continue;
+      // Only run similarity loop when it's not already an exact-brand domain
+      if (!hasExactBrandMatch) {
+        for (const brand of POPULAR_TARGET_BRANDS) {
+          for (const candidate of domainCandidates) {
+            // Inline leet normalization — catches g00gle, paypa1, p@ypal etc.
+            const normalizedCandidate = candidate
+              .replace(/0/g, 'o').replace(/1/g, 'l').replace(/3/g, 'e')
+              .replace(/4/g, 'a').replace(/5/g, 's').replace(/6/g, 'g')
+              .replace(/7/g, 't').replace(/@/g, 'a').replace(/\$/g, 's');
+            const similarity = levenshteinSimilarity(normalizedCandidate, brand);
+            if (similarity > bestSimilarityScore) bestSimilarityScore = similarity;
           }
-          // Inline leet normalization — catches g00gle, paypa1, p@ypal etc.
-          // even if getDomainCandidates() didn't produce a normalized variant
-          const normalizedCandidate = candidate
-            .replace(/0/g, 'o').replace(/1/g, 'l').replace(/3/g, 'e')
-            .replace(/4/g, 'a').replace(/5/g, 's').replace(/6/g, 'g')
-            .replace(/7/g, 't').replace(/@/g, 'a').replace(/\$/g, 's');
-          const similarity = levenshteinSimilarity(normalizedCandidate, brand);
-          if (similarity > bestSimilarityScore) bestSimilarityScore = similarity;
         }
       }
       const typosquattingDetected = !hasExactBrandMatch && bestSimilarityScore > 0.8;
