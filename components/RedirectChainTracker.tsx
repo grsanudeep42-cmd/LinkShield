@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { generateRedirectLevels, GameLevel, RedirectScenario } from '../services/securityLabService';
 import { saveGameProgress, loadGameProgress } from '../services/storageService';
 import { ArrowPathIcon, ShieldCheckIcon, EyeIcon, XMarkIcon } from './Icons';
@@ -15,6 +15,7 @@ export const RedirectChainTracker: React.FC<RedirectChainTrackerProps> = ({ onBa
   const [stage, setStage] = useState<'playing' | 'scanning' | 'feedback'>('playing');
   const [lastResult, setLastResult] = useState<boolean>(false);
   const [activeHopIndex, setActiveHopIndex] = useState(0);
+  const timerRef = useRef<NodeJS.Timeout | null>(null);
 
   useEffect(() => {
     const generated = generateRedirectLevels(100);
@@ -26,6 +27,10 @@ export const RedirectChainTracker: React.FC<RedirectChainTrackerProps> = ({ onBa
         setStreak(data.streak || 0);
       }
     });
+
+    return () => {
+      if (timerRef.current) clearInterval(timerRef.current);
+    };
   }, []);
 
   const level = levels[currentIndex];
@@ -39,11 +44,11 @@ export const RedirectChainTracker: React.FC<RedirectChainTrackerProps> = ({ onBa
     // Simulate scan
     const totalHops = scenario.hops.length;
     let currentHop = 0;
-    const interval = setInterval(() => {
+    timerRef.current = setInterval(() => {
       currentHop++;
       setActiveHopIndex(currentHop);
       if (currentHop >= totalHops) {
-        clearInterval(interval);
+        if (timerRef.current) clearInterval(timerRef.current);
         setTimeout(() => {
           const correct = userSaysDangerous === scenario.isDangerous;
           setLastResult(correct);

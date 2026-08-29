@@ -340,9 +340,10 @@ function calculateDomainRiskScore(
   // Domain age checks - CRITICAL: Less than 5 days = automatic block
   // Well-known domains shouldn't be penalized for missing age data
   const wellKnownDomains = ['leetcode.com', 'github.com', 'stackoverflow.com', 'reddit.com', 
-                             'youtube.com', 'facebook.com', 'twitter.com', 'linkedin.com',
-                             'amazon.com', 'microsoft.com', 'apple.com', 'google.com',
-                             'netflix.com', 'spotify.com', 'discord.com', 'twitch.tv'];
+                             'youtube.com', 'facebook.com', 'twitter.com', 'x.com', 'linkedin.com',
+                             'amazon.com', 'microsoft.com', 'apple.com', 'google.com', 'instagram.com',
+                             'netflix.com', 'spotify.com', 'discord.com', 'twitch.tv', 'vimeo.com',
+                             'cloudflare.com', 'notion.so', 'figma.com', 'stripe.com', 'shopify.com'];
   const isWellKnownDomain = wellKnownDomains.some(d => hostname.toLowerCase().includes(d));
   
   if (domainAge !== null) {

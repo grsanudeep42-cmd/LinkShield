@@ -22,11 +22,14 @@ try {
 }
 
 const app = express();
-const PORT = process.env.PROXY_PORT || 3001;
+const PORT = process.env.PORT || process.env.PROXY_PORT || 3001;
 
 // Enable CORS for all routes
 app.use(cors());
 app.use(express.json({ limit: '16kb' }));
+
+// Helper delay for Puppeteer (waitForTimeout was removed in Puppeteer v20+)
+const delay = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
 
 // Get or create browser instance
 async function getBrowser() {
@@ -168,7 +171,7 @@ app.get('/proxy', async (req, res) => {
           });
           
           // Wait for potential challenges
-          await page.waitForTimeout(3000);
+          await delay(3000);
           
           // Check for challenge pages and wait
           let attempts = 0;
@@ -182,7 +185,7 @@ app.get('/proxy', async (req, res) => {
                 title.toLowerCase().includes('checking your browser') ||
                 pageContent.toLowerCase().includes('cf-browser-verification')) {
               console.log(`[Proxy] ⏳ Challenge detected (${attempts + 1}/${maxAttempts}), waiting...`);
-              await page.waitForTimeout(5000);
+              await delay(5000);
               attempts++;
             } else {
               break;

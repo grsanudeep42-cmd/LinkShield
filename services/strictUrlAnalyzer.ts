@@ -131,23 +131,32 @@ export const StrictUrlAnalyzer = {
 
       // 8. Encoded/Obfuscated Characters (e.g., %20, %2F)
       if (/%[0-9a-fA-F]{2}/.test(url)) {
-        const decoded = decodeURIComponent(url);
-        // Check if encoding is used to hide dangerous symbols
-        if (decoded !== url) {
-           if (decoded.includes('@') || decoded.includes('<') || decoded.includes('>') || decoded.includes('"')) {
-              return {
-                status: UrIResultStatus.DANGEROUS,
-                triggerRule: 'Malicious Character Encoding',
-                reason: 'Usage of URL encoding to hide symbols like "@" or script-related characters to bypass detection.',
-                isHighRisk: true
-              };
-           }
-           
-           result.status = UrIResultStatus.SUSPICIOUS;
-           if (!result.triggerRule) {
-             result.triggerRule = 'Encoded Content Detected';
-             result.reason = 'Uses encoded characters which can be used to obfuscate the actual link or hide malicious parameters.';
-           }
+        try {
+          const decoded = decodeURIComponent(url);
+          // Check if encoding is used to hide dangerous symbols
+          if (decoded !== url) {
+             if (decoded.includes('@') || decoded.includes('<') || decoded.includes('>') || decoded.includes('"')) {
+                return {
+                  status: UrIResultStatus.DANGEROUS,
+                  triggerRule: 'Malicious Character Encoding',
+                  reason: 'Usage of URL encoding to hide symbols like "@" or script-related characters to bypass detection.',
+                  isHighRisk: true
+                };
+             }
+             
+             result.status = UrIResultStatus.SUSPICIOUS;
+             if (!result.triggerRule) {
+               result.triggerRule = 'Encoded Content Detected';
+               result.reason = 'Uses encoded characters which can be used to obfuscate the actual link or hide malicious parameters.';
+             }
+          }
+        } catch {
+          return {
+            status: UrIResultStatus.DANGEROUS,
+            triggerRule: 'Malformed URL Encoding',
+            reason: 'This URL contains invalid percent-encoding sequences intended to cause parsing errors in security filters.',
+            isHighRisk: true
+          };
         }
       }
 
@@ -201,12 +210,12 @@ export const StrictUrlAnalyzer = {
       }
 
       // 14. Nested Domain Patterns
-      const domainPatterns = hostname.match(/([a-z0-9-]+\.)+[a-z]{2,}/gi);
-      if (domainPatterns && domainPatterns.length > 2) {
+      const embeddedTldMatches = hostname.match(/\.(com|org|net|gov|edu|co|io|xyz|app|online|site|info)\./gi);
+      if (embeddedTldMatches && embeddedTldMatches.length >= 1) {
           return {
             status: UrIResultStatus.DANGEROUS,
-            triggerRule: 'Multiple Domain Patterns',
-            reason: 'This URL contains multiple nested domain patterns, a common obfuscation technique for phishing.',
+            triggerRule: 'Nested Domain Patterns',
+            reason: 'This URL contains embedded domain extensions in its subdomains (e.g. ".com."), a common obfuscation technique for phishing.',
             isHighRisk: true
           };
       }

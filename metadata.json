@@ -1,5 +1,0 @@
-{
-  "name": "LinkShield",
-  "description": "A real-time phishing detection and link protection web application. Enter any URL to scan it for suspicious patterns and get an AI-powered safety analysis. Protect yourself from malicious links with heuristic checks and advanced AI.",
-  "requestFramePermissions": []
-}

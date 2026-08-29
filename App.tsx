@@ -6,10 +6,11 @@ import { UrlInputForm } from './components/UrlInputForm';
 import { ScanResultDisplay } from './components/EnhancedScanResultDisplay';
 import { HistoryView } from './components/HistoryView';
 import { LoadingSpinner } from './components/LoadingSpinner';
-import { analyzeUrlHeuristically, checkTrustedDomain } from './services/phishingDetector';
+import { analyzeUrlHeuristically, checkTrustedDomain, checkBlockedDomain } from './services/phishingDetector';
 import { getRiskScoreForHostname } from './services/riskScoringService';
 import { copyUrlToClipboard, getReportingUrlOptions } from './services/reportingService';
 import { analyzeWebsiteContent, checkRateLimit } from './services/contentAnalysisService';
+import { getDomainInfo } from './services/domainInfoService';
 import { useScanHistory } from './hooks/useScanHistory';
 import { useAllowlist } from './hooks/useAllowlist';
 import { validateCertificate } from './services/sslValidationService';
@@ -687,7 +688,6 @@ const App: React.FC = () => {
       try {
         updateProgress(25, 1, 'Checking domain reputation...');
         const hostname = new URL(analysisUrl).hostname;
-        const { checkBlockedDomain } = await import('./services/phishingDetector');
         isBlockedDomain = checkBlockedDomain(hostname);
 
         if (isBlockedDomain) {
@@ -741,12 +741,10 @@ const App: React.FC = () => {
         }),
 
         // Domain age / RDAP / IP geolocation
-        import('./services/domainInfoService')
-          .then((m) => m.getDomainInfo(_hostname))
-          .catch((e: unknown) => {
-            console.warn('Domain info lookup failed:', e);
-            return null as null;
-          }),
+        getDomainInfo(_hostname).catch((e: unknown) => {
+          console.warn('Domain info lookup failed:', e);
+          return null as null;
+        }),
 
         // Website content fetch + analysis
         // Note: domainInfo not pre-passed here (runs in parallel); service fetches its own RDAP

@@ -365,7 +365,7 @@ export const analyzeUrlHeuristically = (url: string): HeuristicResult => {
   }
 
   return {
-    isSuspicious: classification === 'Dangerous',
+    isSuspicious: classification !== 'Safe',
     reasons: reasons,
     score: score,
     classification: classification,
