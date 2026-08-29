@@ -65,24 +65,61 @@ process.on('SIGTERM', async () => {
 
 // Proxy endpoint for content analysis
 app.get('/proxy', async (req, res) => {
-  // ====== expandOnly: resolve redirect chain, return final URL, no content fetch ======
+  // ====== expandOnly: manually follow redirect chain, return each hop ======
   if (req.query.expandOnly === 'true') {
     const rawUrl = req.query.url;
     if (!rawUrl || typeof rawUrl !== 'string') {
       return res.status(400).json({ finalUrl: null, error: 'url_required' });
     }
+
+    interface RedirectHop {
+      url: string;
+      status: number;
+      safe: boolean;
+    }
+
+    const chain: RedirectHop[] = [];
+    let currentUrl = rawUrl;
+    const maxHops = 10;
+
     try {
-      const response = await fetch(rawUrl, {
-        method: 'GET',
-        redirect: 'follow',
-        headers: {
-          'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
-        },
-        signal: AbortSignal.timeout(15000),
+      for (let i = 0; i < maxHops; i++) {
+        const response = await fetch(currentUrl, {
+          method: 'HEAD',
+          redirect: 'manual',
+          headers: {
+            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
+          },
+          signal: AbortSignal.timeout(8000),
+        });
+
+        chain.push({
+          url: currentUrl,
+          status: response.status,
+          safe: currentUrl.startsWith('https://'),
+        });
+
+        if (response.status >= 300 && response.status < 400) {
+          const location = response.headers.get('location');
+          if (!location) break;
+          try {
+            currentUrl = new URL(location, currentUrl).toString();
+          } catch {
+            break;
+          }
+        } else {
+          break; // reached final destination
+        }
+      }
+
+      return res.json({
+        finalUrl: currentUrl,
+        status: chain[chain.length - 1]?.status ?? 200,
+        chain,
+        hopCount: Math.max(0, chain.length - 1),
       });
-      return res.json({ finalUrl: response.url, status: response.status });
     } catch {
-      return res.json({ finalUrl: null, error: 'expansion_failed' });
+      return res.json({ finalUrl: null, error: 'expansion_failed', chain });
     }
   }
   // ====== end expandOnly ======

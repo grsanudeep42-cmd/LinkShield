@@ -59,6 +59,12 @@ const fetchWithTimeout = async (url: string, init: RequestInit = {}, timeoutMs =
   }
 };
 
+interface RedirectHop {
+  url: string;
+  status: number;
+  safe: boolean;
+}
+
 const expandShortUrl = async (
   shortUrl: string,
   maxHops = 5
@@ -70,19 +76,46 @@ const expandShortUrl = async (
   try {
     const proxyBase = getProxyBaseUrl();
     const res = await fetch(
-      `${proxyBase}/proxy?url=${encodeURIComponent(shortUrl)}&expandOnly=true`
+      `${proxyBase}/proxy?url=${encodeURIComponent(shortUrl)}&expandOnly=true`,
+      { signal: AbortSignal.timeout(15000) }
     );
     if (!res.ok) {
       return { success: false, finalUrl: shortUrl, hops: 0, reason: 'proxy_error' };
     }
-    const data = await res.json() as { finalUrl?: string | null; error?: string };
+    const data = await res.json() as { finalUrl?: string | null; error?: string; hopCount?: number };
     console.log('[EXPAND] result from proxy:', data);
     if (data.finalUrl && data.finalUrl !== shortUrl) {
-      return { success: true, finalUrl: data.finalUrl, hops: 1 };
+      return { success: true, finalUrl: data.finalUrl, hops: data.hopCount ?? 1 };
     }
     return { success: false, finalUrl: shortUrl, hops: 0, reason: data.error ?? 'no_redirect' };
   } catch {
     return { success: false, finalUrl: shortUrl, hops: 0, reason: 'fetch_failed' };
+  }
+};
+
+// Tracks the full redirect chain for any URL — runs for every scan, not just shorteners.
+const getRedirectChain = async (
+  url: string
+): Promise<{ chain: RedirectHop[]; hopCount: number; finalUrl: string | null }> => {
+  try {
+    const proxyBase = getProxyBaseUrl();
+    const res = await fetch(
+      `${proxyBase}/proxy?url=${encodeURIComponent(url)}&expandOnly=true`,
+      { signal: AbortSignal.timeout(12000) }
+    );
+    if (!res.ok) return { chain: [], hopCount: 0, finalUrl: null };
+    const data = await res.json() as {
+      finalUrl?: string | null;
+      chain?: RedirectHop[];
+      hopCount?: number;
+    };
+    return {
+      chain: data.chain || [],
+      hopCount: data.hopCount ?? 0,
+      finalUrl: data.finalUrl ?? null,
+    };
+  } catch {
+    return { chain: [], hopCount: 0, finalUrl: null };
   }
 };
 
@@ -693,6 +726,7 @@ const App: React.FC = () => {
         sslResult,
         domainInfo,
         contentAnalysisResultRaw,
+        redirectChainResult,
       ] = await Promise.all([
         // DNS + HSTS risk score
         getRiskScoreForHostname(_hostname).catch((e: unknown) => {
@@ -723,6 +757,9 @@ const App: React.FC = () => {
             })
           : (console.log('[LinkShield] Rate limit exceeded for content analysis:', _hostname),
              Promise.resolve(null as null)),
+
+        // Real redirect chain tracking — fires for every URL, not just shorteners
+        getRedirectChain(analysisUrl).catch(() => ({ chain: [] as RedirectHop[], hopCount: 0, finalUrl: null as null })),
       ]);
 
       if (signal.aborted) return;
@@ -806,8 +843,10 @@ const App: React.FC = () => {
       const hasHyphenInDomain = hostname.includes('-');
       const subdomainCount = Math.max(0, hostname.split('.').length - 2);
 
-      const redirects = contentAnalysisResult?.analysis?.security?.redirects || [];
-      const redirectCount = Array.isArray(redirects) ? redirects.length : 0;
+      // Use real redirect chain from proxy (replaces always-empty contentAnalysis.security.redirects)
+      const redirectCount = redirectChainResult?.hopCount ?? 0;
+      const redirectChain: RedirectHop[] = redirectChainResult?.chain ?? [];
+      console.log(`[LinkShield] Redirect chain: ${redirectCount} hops`, redirectChain.map(h => h.url));
       const hasHttpsValid = contentAnalysisResult?.analysis?.security?.hasHttps ?? parsedUrl.protocol === 'https:';
 
       const forms = contentAnalysisResult?.analysis?.formFields || [];
