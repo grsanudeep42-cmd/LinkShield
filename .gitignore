@@ -41,6 +41,9 @@ data/
 .agent/
 .cursor/
 
+# Scratch / temp scripts
+scratch/
+
 # Internal metadata
 metadata.json
 
