@@ -1,0 +1,54 @@
+Copyright (c) 2026 Anudeep (grsanudeep42-cmd)
+All Rights Reserved.
+
+LINKSHIELD — PROPRIETARY RESEARCH SOFTWARE LICENSE
+
+This software and its associated source code, documentation, algorithms,
+and all related materials ("the Software") are the exclusive intellectual
+property of the author(s) and are protected by copyright law and
+international treaties.
+
+RESTRICTIONS — THE FOLLOWING ARE STRICTLY PROHIBITED WITHOUT PRIOR
+WRITTEN PERMISSION FROM THE COPYRIGHT HOLDER:
+
+  1. Using, copying, reproducing, or executing the Software or any portion
+     of it, in whole or in part, for any purpose — personal, academic,
+     commercial, or otherwise.
+
+  2. Modifying, adapting, translating, or creating derivative works based
+     on the Software.
+
+  3. Distributing, sublicensing, selling, renting, leasing, or otherwise
+     transferring the Software or any rights therein to any third party.
+
+  4. Reverse engineering, decompiling, or disassembling the Software.
+
+  5. Incorporating the Software or any part of it into another project,
+     product, or research work without explicit written consent.
+
+ACADEMIC USE & CITATION:
+
+  If this work is referenced, cited, or discussed in any academic paper,
+  thesis, presentation, or publication, proper attribution must be given
+  to the original author(s). Referencing this work does NOT grant any
+  license to use the source code.
+
+  Citation format (adapt to your style guide):
+    Anudeep, "LinkShield: QR & Phishing Detection System," 2026.
+    GitHub: https://github.com/grsanudeep42-cmd/LinkShield
+
+NO WARRANTY:
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+  EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+  MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+  IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES,
+  OR OTHER LIABILITY ARISING FROM THE USE OF OR INABILITY TO USE THE SOFTWARE.
+
+ENFORCEMENT:
+
+  Any unauthorized use of this Software constitutes copyright infringement
+  and may result in civil and/or criminal penalties under applicable law.
+
+For licensing inquiries or permissions, contact the copyright holder
+via GitHub: https://github.com/grsanudeep42-cmd
