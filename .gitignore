@@ -13,8 +13,18 @@ android/.gradle/
 .env.*
 !.env.example
 
-# Paper drafts & PDFs (not for public repo)
+# Paper drafts & research notes (not for public repo)
 *.pdf
+*.tex
+conclusion_expansion.tex
+link_analysis_techniques.md
+Generate_Architecture.html
+
+# Android build logs & artifacts
+android/build_log*.txt
+android/build_output.txt
+android/build_trace.txt
+android/build_info.txt
 
 # Utility / scratch scripts
 extract_pdf.py
